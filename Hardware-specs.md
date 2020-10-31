@@ -1,6 +1,6 @@
 # Raspberry Pi 4
 
-Usually raspberries are cheap but for the purpose of creating a desktop pc that runs Ubuntu it is only natural to chose the latest version, the Raspberry Pi 4 Model B.
+Usually raspberries are cheap but for the purpose of creating a desktop PC that runs Ubuntu it is only natural to chose the latest version, the Raspberry Pi 4 Model B.
 
 Worth mentioning is the fact that we can overclock the CPU and the GPU so definitely go for the case that can incorporate heatsinks and active fans.
 
@@ -9,10 +9,10 @@ Worth mentioning is the fact that we can overclock the CPU and the GPU so defini
 * although the pi board can run on a 3V we also need to run the fan
 
 **Side note**
-this is not a silent fan, a 12V fan would be better (db wise) but it's close to impossible to find a suitable case for it (unless you own a 3D printer)
+what I got in the kit is not a silent fan, a 12V fan would be better (_db wise_) but it's close to impossible to find a suitable case for it (unless you own a 3D printer).
 
 
-I live in the Netherlands and Amazon charged outrageous amounts to ship so it was logical that i chose a local provider: [Raspberry Store](https://www.raspberrystore.nl/PrestaShop/complete-sets/281-raspberry-pi-4-8gb-fan-kit-2019-met-heatsinks-en-actieve-ventilator-8718734751588.html).
+I live in the Netherlands and Amazon charged outrageous amounts to ship so it was logical that I chose a local provider: [Raspberry Store](https://www.raspberrystore.nl/PrestaShop/complete-sets/281-raspberry-pi-4-8gb-fan-kit-2019-met-heatsinks-en-actieve-ventilator-8718734751588.html).
 
 The kit includes:
 
