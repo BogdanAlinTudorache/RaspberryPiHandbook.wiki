@@ -1,0 +1,16 @@
+***
+# Raspberry Pi Handbook
+## Chapters
+***
+
+1. Hardware specs
+    1. Raspberry Pi 4
+    2. Overclocking
+2. Flash SD
+    1. Raspberry Pi Images
+    2. Balena
+3. Install Ubuntu-Desktop (with Desktopify)
+4. Install pre-requisites
+5. Install MySql
+6. Install Phpmyadmin
+
