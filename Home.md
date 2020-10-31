@@ -3,7 +3,7 @@
 ## Chapters
 ***
 
-1. Hardware specs
+1. [Hardware Specs](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Hardware-specs)
     1. Raspberry Pi 4
     2. Overclocking
 2. Flash SD
