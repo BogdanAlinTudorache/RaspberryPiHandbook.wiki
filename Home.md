@@ -6,7 +6,7 @@
 1. [Hardware Specs](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Hardware-specs)
     1. Raspberry Pi 4
     2. Overclocking
-2. Flash SD
+2. [Flash SD](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Flash-SD)
     1. Raspberry Pi Images
     2. Balena
 3. Install Ubuntu-Desktop (with Desktopify)
