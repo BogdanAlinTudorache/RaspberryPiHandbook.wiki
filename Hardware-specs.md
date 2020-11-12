@@ -16,7 +16,7 @@ I live in the Netherlands and Amazon charged outrageous amounts to ship so it wa
 
 The kit includes:
 
-_Raspberry Pi 4 model B_
+**Raspberry Pi 4 model B**
 
     * RAM - 8Gb
 
@@ -33,24 +33,26 @@ _Raspberry Pi 4 model B_
     * Power over Ethernet (PoE) enabled RJ45 giving PoE capability via PoE HAT
 
 
-_SD card_
+**SD card**
 
     * 16Gb
 
-_Black raspberry power adapter (3A)_
+**Black raspberry power adapter (3A)**
 
-_Black case_
+**Black case**
 
-    * heatsinks
+* heatsinks*
 
-    * fan
+* fan
 
-_HDMI-microHDMI cable_
+**HDMI-microHDMI cable**
 
-_Network cable_
+**Network cable*
 
     * 1m
 
 I was not happy with their SD card and had an old Toshiba card lying around that i used as boot medium but at a latter point I decided to upgrade and after much research there was only one contender left, the [Samsung Evo Plus](https://www.dataio.nl/samsung-evo-plus-64-gb-micro-sd-geheugenkaart-100mb-s/).
+
+* If you don't know how to attach the heatsinks go to [littlebird](https://www.littlebird.com.au/a/how-to/163/how-to-attach-heatsinks-to-raspberry-pi-4), their article is pretty straightforward.
 
 
