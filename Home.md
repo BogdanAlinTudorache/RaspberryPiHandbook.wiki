@@ -19,7 +19,7 @@
 
 **3.** _Booting from SSD_ (not tested)
 
-**4.** Install Ubuntu-Desktop (with Desktopify)
+**4.** Install Ubuntu Desktop (with Desktopify)
 
 **5.** Install software prerequisites
 
