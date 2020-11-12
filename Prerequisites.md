@@ -1,7 +1,7 @@
 # 1. Insert SD card
 
 First and foremost we must insert our SD card in the laptop, dongle or card reader.
-Next we will format the card. If you don't know how to do it, click [here](https://www.google.com/search?q=how+to+format+a+card&rlz=1C5CHFA_enNL892NL893&oq=how+to+format+a+card&aqs=chrome..69i57j0l6.4431j0j9).
+Next we will format the card. If you don't know how to do it, click [here](https://www.google.com/search?q=how+to+format+a+card).
 
 <a target="_blank" href="https://www.google.com/search?q=how+to+format+a+card" >here</a>
 
