@@ -18,38 +18,38 @@ The kit includes:
 
 **Raspberry Pi 4 model B**
 
-* RAM - 8Gb
+* `RAM - 8Gb`
 
-* CPU - 1.5 GHz (Quad core Cortex A72 64 bit SoC)
+* `CPU - 1.5 GHz (Quad core Cortex A72 64-bit SoC)`
 
-* Gigabit Ethernet
+* `Gigabit Ethernet`
 
-* 2 x USB 2.0 / 2 x USB 3.0 ports
+* `2 x USB 2.0 / 2 x USB 3.0 ports`
 
-* 2 x micro HDMI, 4k video
+* `2 x micro HDMI, 4k video`
 
-* 5V / 3A DC via USB type C connector
+* `5V / 3A DC via USB type C connector`
 
-* Power over Ethernet (PoE) enabled RJ45 giving PoE capability via PoE HAT
+* `Power over Ethernet (PoE) enabled RJ45 giving PoE capability via PoE HAT`
 
 
 **SD card**
 
-* 16Gb
+* `16Gb`
 
 **Black raspberry power adapter (3A)**
 
 **Black case**
 
-* heatsinks *
+* `heatsinks` *
 
-* fan
+* `fan`
 
 **HDMI-microHDMI cable**
 
-**Network cable*
+**Network cable**
 
-* 1m
+* `1m`
 
 I was not happy with their SD card and had an old Toshiba card lying around that i used as boot medium but at a latter point I decided to upgrade and after much research there was only one contender left, the [Samsung Evo Plus](https://www.dataio.nl/samsung-evo-plus-64-gb-micro-sd-geheugenkaart-100mb-s/).
 
