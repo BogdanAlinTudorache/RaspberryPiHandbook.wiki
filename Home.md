@@ -9,7 +9,7 @@
 2. [Flash SD](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Flash-SD)
     1. Raspberry Pi Imager
     2. Balena
-3. _Booting from SSD_ (wip)
+3. _Booting from SSD_ (not tested)
 4. Install Ubuntu-Desktop (with Desktopify)
 5. Install pre-requisites
 6. Install MySql
