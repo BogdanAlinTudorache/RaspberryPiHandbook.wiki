@@ -10,6 +10,7 @@
     1. Raspberry Pi Imager
     2. Balena Etcher
     3. Overclocking (_optional_)
+
 **3.** _Booting from SSD_ (not tested)
 **4.** Install Ubuntu-Desktop (with Desktopify)
 **5.** Install pre-requisites
