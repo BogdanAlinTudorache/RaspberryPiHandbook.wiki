@@ -4,12 +4,17 @@
 ***
 
 **1.** [Hardware Specs](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Hardware-specs)
+
     1. Raspberry Pi 4
+
     2. Overclocking
 
 **2.** [Flash OS](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Prerequisites)
+
     1. Raspberry Pi Imager
+
     2. Balena Etcher
+
     3. Overclocking (_optional_)
 
 **3.** _Booting from SSD_ (not tested)
