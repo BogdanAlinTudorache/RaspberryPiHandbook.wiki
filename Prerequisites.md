@@ -2,6 +2,9 @@
 
 First and foremost we must insert our SD card in the laptop, dongle or card reader.
 Next we will format the card. If you don't know how to do it, click [here](https://www.google.com/search?q=how+to+format+a+card&rlz=1C5CHFA_enNL892NL893&oq=how+to+format+a+card&aqs=chrome..69i57j0l6.4431j0j9).
+
+<a href="https://www.google.com/search?q=how+to+format+a+card&rlz=1C5CHFA_enNL892NL893&oq=how+to+format+a+card&aqs=chrome..69i57j0l6.4431j0j9)" target="_blank" rel="noopener noreferrer">Link</a>
+
 # 2. Install OS
 The operation of writing the operating system (OS) on a SD (Secure Digital) card is called _flashing_ or _burning_.
 People dread about this, the same way people dread the installing of Windows on a PC (personal computer), but there is nothing to fear, when having the right tools we will complete this in a jiffy.
