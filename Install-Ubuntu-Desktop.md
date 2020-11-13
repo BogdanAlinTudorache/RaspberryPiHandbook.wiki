@@ -11,9 +11,9 @@ Fourth step is the simplest one, plug in your power adapter and connect it throu
 
 After ~30 seconds you'll be prompted to log in, then change your password (initial/current password -> new password -> re-type new password) **
 
-> User : ubuntu
+> User: ubuntu
 
-> Initial password : ubuntu
+> Initial password: ubuntu
 
 **Make sure you remember it or risk starting over.
 
