@@ -17,9 +17,9 @@
 
     b. Balena Etcher
 
-    c. Overclocking (optional)
+    c. _Overclocking_ (optional)
 
-    d. Headless (optional)
+    d. _Headless_ (optional)
 
 **C.** _Booting from SSD_ (not tested)
 
