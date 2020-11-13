@@ -39,7 +39,7 @@ Or simply run: `sudo apt install rpi-imager` (on Mac or Linux)
 
 ***
 
-                                                       **Congrats, you're done!**
+                                                  **Congrats, you're done!**
 
 
 ***
@@ -78,6 +78,6 @@ Navigate to the [Balena Etcher](https://www.balena.io/etcher/) site and choose y
 
 ***
 
-                                                       **Congrats, you're done!**
+                                                  **Congrats, you're done!**
 
 ***
