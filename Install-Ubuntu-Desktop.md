@@ -42,7 +42,7 @@ Once that is done run: `sudo restart` and you'll be prompted to the login window
 
 ***
 
-                                                      **Congrats, you're done!**
+                                                    **Congrats, you're done!**
 
 ***
 
