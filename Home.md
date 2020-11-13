@@ -19,7 +19,7 @@
 
     c. _Overclocking_ (optional)
 
-    d. _Headless_ (alternative)
+    d._Headless_ (alternative)
 
 **C.** _Booting from SSD_ (not tested)
 
