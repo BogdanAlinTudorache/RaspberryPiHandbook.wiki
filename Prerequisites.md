@@ -39,7 +39,7 @@ Or simply run: `sudo apt install rpi-imager` (on Mac or Linux)
 
 ***
 
-                                                  **Congrats, you're done!**
+                                                **Congrats, you're done!**
 
 
 ***
@@ -69,7 +69,7 @@ Navigate to the [Balena Etcher](https://www.balena.io/etcher/) site and choose y
 
     B. Flash from file <-- select the Ubuntu image we just downloaded
 
-    C. Select target <-- select the SD we just formated
+    C. Select target <-- select the SD we just formatted
 
     D. Flash
 
@@ -78,6 +78,6 @@ Navigate to the [Balena Etcher](https://www.balena.io/etcher/) site and choose y
 
 ***
 
-                                                  **Congrats, you're done!**
+                                                **Congrats, you're done!**
 
 ***
