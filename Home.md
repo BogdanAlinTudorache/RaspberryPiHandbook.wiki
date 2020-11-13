@@ -9,7 +9,7 @@
 
     2. Overclocking
 
-**2.** [Flash OS](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Prerequisites)
+**2.** [Prerequisites - operating system](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Prerequisites)
 
     1. Raspberry Pi Imager
 
