@@ -3,27 +3,27 @@
 ## Chapters
 ***
 
-**1.** [Hardware specifications](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Hardware-specs)
+**A.** [Hardware specifications](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Hardware-specs)
 
-    1. Raspberry Pi 4
+    a. Raspberry Pi 4
 
-    2. Overclocking
+    b. Overclocking
 
-**2.** [Prerequisites - operating system](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Prerequisites)
+**B.** [Prerequisites - operating system](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Prerequisites)
 
-    1. Raspberry Pi Imager
+    a. Raspberry Pi Imager
 
-    2. Balena Etcher
+    b. Balena Etcher
 
-    3. Overclocking (optional)
+    c. Overclocking (optional)
 
-**3.** _Booting from SSD_ (not tested)
+**C.** _Booting from SSD_ (not tested)
 
-**4.** Install Ubuntu Desktop (with Desktopify)
+**D.** Install Ubuntu Desktop (with Desktopify)
 
-**5.** Install software prerequisites
+**E.** Install software prerequisites
 
-**6.** Install MySql
+**F.** Install MySql
 
-**7.** Install Phpmyadmin
+**G.** Install Phpmyadmin
 
