@@ -1,5 +1,5 @@
 ***
-# Raspberry Pi Handbook
+# The complete Raspberry Pi Handbook
 
 ***
 ## Chapters
