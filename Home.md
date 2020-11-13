@@ -23,7 +23,7 @@
 
 **C.** _Booting from SSD_ (not tested)
 
-**D.** Install Ubuntu Desktop (with Desktopify)
+**D.** [Install Ubuntu Desktop (with Desktopify)](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Install-Ubuntu-Desktop) 
 
 **E.** Install software prerequisites
 
