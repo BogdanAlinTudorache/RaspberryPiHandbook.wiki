@@ -24,9 +24,11 @@
 
 **D.** [Install Ubuntu Desktop (with Desktopify)](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Install-Ubuntu-Desktop) 
 
-**E.** [Prerequisites - Software Install](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Install-software-prerequisites)
+**E.** [Prerequisites - Software Install](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Prerequisites----OS-install)
 
 **F.** Install MySql
 
 **G.** Install Phpmyadmin
+
+
 
