@@ -148,3 +148,13 @@ To save: _CONTROL+X_ and _Yes_.
 ***
 
 ### 3.b. Firmware warning icons
+
+Keeping it plain and simple, we have 3 possibilities:
+
+    * Under voltage (left)
+    * Over temperature (80-85°C) 
+    * Over temperature ( > 85°C) 
+
+    
+<img src="http://drive.google.com/uc?export=view&id=1cfcRrV0UlKMIcvADGFvuB8PZOAcUDwQj" width="500" height="300" alt="warningicons">
+
