@@ -128,6 +128,9 @@ We will update the config.txt file to set a new upper limit for the clock freque
 
           over_voltage=6
           arm_freq=2000
+
+To save: _CONTROL+X_ and _Yes_.
+
 * Last step is to restart the pi, this is needed for the changes to take effect:
 
       sudo reboot
