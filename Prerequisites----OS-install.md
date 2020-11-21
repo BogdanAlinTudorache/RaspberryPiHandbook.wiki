@@ -24,7 +24,7 @@ Both are pretty simple to use and on a personal level I would definitely go for 
 
 
 
-## Raspberry Pi Imager
+## 2.a. Raspberry Pi Imager
 1. Download executable
 
 Depending on the operating system you're using chose one of the 3 from this downloads page: [Raspberry Software](https://www.raspberrypi.org/software/).
@@ -44,7 +44,7 @@ Or simply run: `sudo apt install rpi-imager` (on Mac or Linux)
 
 ***
 
-## Balena Etcher
+## 2.b. Balena Etcher
 
 1. Download ios
 
@@ -82,29 +82,64 @@ Navigate to the [Balena Etcher](https://www.balena.io/etcher/) site and choose y
 
 ***
 
-## Overclocking
+# 3 Overclocking
+## 3.a. config.txt 
 
 This process is extremely simple and can be done _during_ the flashing of the SD card or even _after_.
 
 What we need to do is edit the **config.txt** file and set some parameters.
 
 - But what actually is overclocking?
-- Simple answer: Changing the CPU frequency from the default 1.5Ghz to higher values, even to 2.1GHz which is the maximum supported value.
+- Simple answer: Changing the CPU clock frequency from the default 1.5Ghz to higher values, even to 2.1GHz which is the maximum supported value.
 
 **!!** Keep in mind that the CPU temperature will increase drastically and that is why we need a fan (see [Hardware Specs](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Hardware-specs) ) or even a cooling case (although the latter is not very efficient and will decrease the CPU performance *)
 
 It is not recommended to overclock without having the proper means to cool it off.
 
 *[Inner Monologue]: Now you ask yourself one out of two things:
+
     1. Will the board simply melt?
+
     2. What did he mean by decrease CPU performance?
 
 Well, the answers are very simple and intertwined:
+
     1. No.
+
     2. And no, it will not melt because the CPU will start throttling and yes, it will start thermal throttling.**
 
 ** Thermal throttling means that the temperature of the overclocked CPU is higher than normally, and the CPU will slow down.
 
 > Enough small talk, let's go down to business.
 
-We’re going to use the config.txt file to set a new upper limit for the clock frequency. Open another Terminal window and enter: sudo nano /boot/config.txt
+We will update the config.txt file to set a new upper limit for the clock frequency.
+
+* Open a Terminal window (Control + T) and type: 
+
+          sudo nano /boot/config.txt
+* Uncomment to overclock the arm. 700 MHz is the default.
+
+          #arm_freq=700
+* Change the settings to:
+
+      #uncomment to overclock the arm. 700 MHz is the default.
+
+          over_voltage=6
+          arm_freq=2000
+* Last step is to restart the pi, this is needed for the changes to take effect:
+
+      sudo reboot
+
+* The maximum is:
+
+      over_voltage=6
+      arm_freq=2147
+      gpu_freq=750
+
+***
+
+                                                **Congrats, you're done!**
+
+***
+
+### 3.b. Firmware warning icons
