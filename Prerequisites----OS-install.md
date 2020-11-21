@@ -106,3 +106,5 @@ Well, the answers are very simple and intertwined:
 ** Thermal throttling means that the temperature of the overclocked CPU is higher than normally, and the CPU will slow down.
 
 > Enough small talk, let's go down to business.
+
+We’re going to use the config.txt file to set a new upper limit for the clock frequency. Open another Terminal window and enter: sudo nano /boot/config.txt
