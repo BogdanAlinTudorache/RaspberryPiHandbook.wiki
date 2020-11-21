@@ -96,7 +96,9 @@ What we need to do is edit the **config.txt** file and set some parameters.
 
 It is not recommended to overclock without having the proper means to cool it off.
 
-*[Inner Monologue]: Now you ask yourself one out of two things:
+*[Inner Monologue]
+
+Now you ask yourself one out of two things:
 
     1. Will the board simply melt?
 
