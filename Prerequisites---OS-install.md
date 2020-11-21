@@ -81,3 +81,28 @@ Navigate to the [Balena Etcher](https://www.balena.io/etcher/) site and choose y
                                                 **Congrats, you're done!**
 
 ***
+
+## Overclocking
+
+This process is extremely simple and can be done _during_ the flashing of the SD card or even _after_.
+
+What we need to do is edit the **config.txt** file and set some parameters.
+
+- But what actually is overclocking?
+- Simple answer: Changing the CPU frequency from the default 1.5Ghz to higher values, even to 2.1GHz which is the maximum supported value.
+
+**!!** Keep in mind that the CPU temperature will increase drastically and that is why we need a fan (see [Hardware Specs](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Hardware-specs) ) or even a cooling case (although the latter is not very efficient and will decrease the CPU performance *)
+
+It is not recommended to overclock without having the proper means to cool it off.
+
+*[Inner Monologue]: Now you ask yourself one out of two things:
+    1. Will the board simply melt?
+    2. What did he mean by decrease CPU performance?
+
+Well, the answers are very simple and intertwined:
+    1. No.
+    2. And no, it will not melt because the CPU will start throttling and yes, it will start thermal throttling.**
+
+** Thermal throttling means that the temperature of the overclocked CPU is higher than normally, and the CPU will slow down.
+
+> Enough small talk, let's go down to business.
