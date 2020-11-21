@@ -149,12 +149,18 @@ To save: _CONTROL+X_ and _Yes_.
 
 ### 3.b. Firmware warning icons
 
-Keeping it plain and simple, we have 3 possibilities:
+Keeping it plain and simple, we have 3 possibilities, _from left to right_:
 
-    * Under voltage (left)
-    * Over temperature (80-85°C) 
-    * Over temperature ( > 85°C) 
+    i.   Over temperature (80-85°C) 
 
+    ii.  Over temperature ( > 85°C) 
+
+    iii. Under voltage 
     
-<img src="http://drive.google.com/uc?export=view&id=1cfcRrV0UlKMIcvADGFvuB8PZOAcUDwQj" width="500" height="300" alt="warningicons">
+<img src="http://drive.google.com/uc?export=view&id=1g8dpAtQYayCasRbBVf1m45P3a7S3Sjmh" width="500" height="300" alt="warningicons">
 
+i.    If the temperature of the SoC is between 80°C and 85°C, this icon is displayed. The ARM cores will be throttled back in an attempt to reduce the core temperature.
+
+ii.  If the temperature of the SoC is above 85°C, this icon is displayed. The ARM cores will be throttled back in an attempt to reduce the core temperature.
+
+iii. If the power supply to the Pi drops below 4.63 V (+/-5%), this lightning bolt icon is displayed.
