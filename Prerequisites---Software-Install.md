@@ -1,0 +1,21 @@
+# As simple as running a script
+
+Oh, wait! That's exactly what's needed.
+
+Download the script onto your new Ubuntu Desktop -> [prerequisites.sh](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/blob/main/prerequites.sh)
+
+Give the script execution rights:
+
+       chmod 755 prerequisite.sh
+
+Run it with sudo:
+
+       sudo ./prerequisite.sh
+
+Insert your password and wait, this should take at least 10-15 minutes.
+
+***
+
+                                                **Congrats, you're done!**
+
+***
