@@ -10,7 +10,7 @@
 
     b. Overclocking
 
-**B.** [Prerequisites - OS Install](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Prerequisites---Software-Install)
+**B.** [Prerequisites - OS Install](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Prerequisites----OS-install)
 
     a. Raspberry Pi Imager
 
@@ -24,7 +24,7 @@
 
 **D.** [Install Ubuntu Desktop (with Desktopify)](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Install-Ubuntu-Desktop) 
 
-**E.** [Prerequisites - Software Install](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Prerequisites----OS-install)
+**E.** [Prerequisites - Software Install](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Prerequisites---Software-Install)
 
 **F.** Install MySql
 
