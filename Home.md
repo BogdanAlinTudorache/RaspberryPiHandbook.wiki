@@ -10,7 +10,7 @@
 
     b. Overclocking
 
-**B.** [Prerequisites - operating system](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Prerequisites)
+**B.** [Prerequisites - OS Install](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Prerequisites)
 
     a. Raspberry Pi Imager
 
