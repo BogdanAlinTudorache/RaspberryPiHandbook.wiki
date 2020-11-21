@@ -1,0 +1,1 @@
+[prerequisites.sh](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/blob/main/prerequites.sh)
