@@ -25,7 +25,7 @@ Both are pretty simple to use and on a personal level I would definitely go for 
 
 
 ## B.1. Raspberry Pi Imager
-### a. Download executable
+### B.1.1. Download executable
 
 Depending on the operating system you're using chose one of the 3 from this downloads page: [Raspberry Software](https://www.raspberrypi.org/software/).
 
@@ -33,11 +33,11 @@ Or simply run: `sudo apt install rpi-imager` (on Mac or Linux)
 
 <img src="http://drive.google.com/uc?export=view&id=1cpUXIim5ILVrG7jvvgcm_nJ8Dx4y0PO-" width="500" height="260" alt="RaspberryImagerDrive">
 
-b. Open the app and choose your desired OS to flash - `Download Ubuntu Server 20.04`
+B.1.2. Open the app and choose your desired OS to flash - `Download Ubuntu Server 20.04`
 
-c. Chose SD card
+B.1.3. Chose SD card
 
-d. Write
+B.1.4. Write
 
 ***
 
@@ -48,7 +48,7 @@ d. Write
 
 ## B.2. Balena Etcher
 
-a. Download ios
+B.2.1. Download ios
 
 
 Navigate to the [Ubuntu Download](https://ubuntu.com/download/raspberry-pi) for Raspberry Pis.
@@ -59,21 +59,21 @@ We have a Raspberry Pi Model B that has a processor on 64-bit, so naturally we w
 
 Naturally we can also close to download the Ubuntu Desktop 20.10 and install it. But that is not what we're trying to achieve and in order to smoothen our desktop experience we will use another program (Desktopify), about which I'll talk about later.
 
-b. Download executable
+B.2.2. Download executable
 
 Navigate to the [Balena Etcher](https://www.balena.io/etcher/) site and choose your installer depending once again on your operating system
 
 <img src="http://drive.google.com/uc?export=view&id=1qHEeFciz9lV82sdmij_6g700I1JXDqJV" width="280" height="220" alt="RaspberryImagerDrive">
 
-c. Flash the .ios 
+B.2.3. Flash the .ios 
 
-    i. Open Balena
+    a. Open Balena
 
-    ii. Flash from file <-- select the Ubuntu image we just downloaded
+    b. Flash from file <-- select the Ubuntu image we just downloaded
 
-    iii. Select target <-- select the SD we just formatted
+    c. Select target <-- select the SD we just formatted
 
-    iiii. Flash
+    d. Flash
 
 <img src="http://drive.google.com/uc?export=view&id=1-Gz_wE8OqvVuM_yhWpmdwBKEJfG__F09" width="1000" height="400" alt="RaspberryImagerDrive">
 
