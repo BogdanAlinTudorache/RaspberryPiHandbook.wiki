@@ -26,7 +26,7 @@
 
 **E.** [Prerequisites - Software Install](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Prerequisites---Software-Install)
 
-**F.** Install MySql
+**F.** [Install MySQL](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Install-MySQL)
 
 **G.** Install Phpmyadmin
 
