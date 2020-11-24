@@ -1,4 +1,4 @@
-# 1. Insert SD card
+# A. Insert SD card
 
 * First and foremost we must insert our SD card in the laptop, dongle or card reader.
 
@@ -8,7 +8,7 @@
 
 *And if you don't know how to do it, follow the steps from [here](https://www.wikihow.com/Format-an-SD-Card).
 
-# 2. Flash OS
+# B. Flash OS
 The operation of writing the `operating system `(OS) on a `SD` (Secure Digital) card is called `flashing` or `burning the image`.
 
 The OS is downloaded as an _iso_ (image of operating system), but it's not mandatory to do it so.
@@ -24,8 +24,8 @@ Both are pretty simple to use and on a personal level I would definitely go for 
 
 
 
-## 2.a. Raspberry Pi Imager
-1. Download executable
+## B.1. Raspberry Pi Imager
+### a. Download executable
 
 Depending on the operating system you're using chose one of the 3 from this downloads page: [Raspberry Software](https://www.raspberrypi.org/software/).
 
@@ -33,9 +33,11 @@ Or simply run: `sudo apt install rpi-imager` (on Mac or Linux)
 
 <img src="http://drive.google.com/uc?export=view&id=1cpUXIim5ILVrG7jvvgcm_nJ8Dx4y0PO-" width="500" height="260" alt="RaspberryImagerDrive">
 
-2. Open the app and choose your desired OS to flash - `Download Ubuntu Server 20.04`
-3. Chose SD card
-4. Write
+b. Open the app and choose your desired OS to flash - `Download Ubuntu Server 20.04`
+
+c. Chose SD card
+
+d. Write
 
 ***
 
@@ -44,9 +46,9 @@ Or simply run: `sudo apt install rpi-imager` (on Mac or Linux)
 
 ***
 
-## 2.b. Balena Etcher
+## B.2. Balena Etcher
 
-1. Download ios
+a. Download ios
 
 
 Navigate to the [Ubuntu Download](https://ubuntu.com/download/raspberry-pi) for Raspberry Pis.
@@ -57,23 +59,23 @@ We have a Raspberry Pi Model B that has a processor on 64-bit, so naturally we w
 
 Naturally we can also close to download the Ubuntu Desktop 20.10 and install it. But that is not what we're trying to achieve and in order to smoothen our desktop experience we will use another program (Desktopify), about which I'll talk about later.
 
-2. Download executable
+b. Download executable
 
 Navigate to the [Balena Etcher](https://www.balena.io/etcher/) site and choose your installer depending once again on your operating system
 
 <img src="http://drive.google.com/uc?export=view&id=1qHEeFciz9lV82sdmij_6g700I1JXDqJV" width="280" height="220" alt="RaspberryImagerDrive">
 
-3. Flash the .ios 
+c. Flash the .ios 
 
-    A. Open Balena
+    i. Open Balena
 
-    B. Flash from file <-- select the Ubuntu image we just downloaded
+    ii. Flash from file <-- select the Ubuntu image we just downloaded
 
-    C. Select target <-- select the SD we just formatted
+    iii. Select target <-- select the SD we just formatted
 
-    D. Flash
+    iiii. Flash
 
-<img src="http://drive.google.com/uc?export=view&id=1cfcRrV0UlKMIcvADGFvuB8PZOAcUDwQj" width="1000" height="500" alt="RaspberryImagerDrive">
+<img src="http://drive.google.com/uc?export=view&id=1-Gz_wE8OqvVuM_yhWpmdwBKEJfG__F09" width="1000" height="400" alt="RaspberryImagerDrive">
 
 
 ***
@@ -82,8 +84,8 @@ Navigate to the [Balena Etcher](https://www.balena.io/etcher/) site and choose y
 
 ***
 
-# 3 Overclocking
-## 3.a. config.txt 
+# C. Overclocking
+## C.1. config.txt 
 
 This process is extremely simple and can be done _during_ the flashing of the SD card or even _after_.
 
@@ -118,7 +120,7 @@ We will update the config.txt file to set a new upper limit for the clock freque
 
 * Open a Terminal window (Control + T) and type: 
 
-          sudo nano /boot/config.txt
+         $ sudo nano /boot/config.txt
 * Uncomment to overclock the arm. 700 MHz is the default.
 
           #arm_freq=700
@@ -133,7 +135,7 @@ To save: _CONTROL+X_ and _Yes_.
 
 * Last step is to restart the pi, this is needed for the changes to take effect:
 
-      sudo reboot
+      $ sudo reboot
 
 * The maximum is:
 
@@ -147,7 +149,7 @@ To save: _CONTROL+X_ and _Yes_.
 
 ***
 
-### 3.b. Firmware warning icons
+### C.2. Firmware warning icons
 
 Keeping it plain and simple, we have 3 possibilities, _from left to right_:
 
