@@ -1,4 +1,4 @@
-# A. Installing MySQL
+## A. Installing MySQL
 
 I'm not going to bore you with all the tedious details but please remember that mysql is an open-source database management system.
 
@@ -10,7 +10,7 @@ b. Install the mysql-server package:
 
 `$ sudo apt install mysql-server`
 
-# B. Configure MySQL
+## B. Configure MySQL
 
 * First command must be ran with _sudo_ and it will take us through a series of prompts, this is the express and basic configuration
 
@@ -36,7 +36,7 @@ b. Install the mysql-server package:
 
 * The script will ask if you want to continue with the current _password_ you just entered or if you want to enter a new one. I chose `Y` (no use going through that ordeal again) and then `ENTER` to accept the defaults for all the subsequent questions.
 
-# C. Creating a new User and Granting Privileges
+## C. Creating a new User and Granting Privileges
 
 When we installed MySQL we created a **root** user (which has the highest privileges of them all).
 
@@ -62,7 +62,7 @@ We will use `mysql_native_password` because there is a well known problem with P
 
 To exit: `mysql> exit`
 
-# D. Connecting with our dummy account
+## D. Connecting with our dummy account
 
 -u stands for user
 
