@@ -1,4 +1,4 @@
-## Booting from SD
+## A. Booting from SD
 
 
 First and foremost, _insert_ the SD card in the raspberry.
@@ -17,7 +17,7 @@ After ~30 seconds you'll be prompted to log in, then change your password (initi
 
 **Make sure you remember it or risk starting over.
 
-## **Desktopify**:
+## B. Desktopify:
 1. _Clone_ the Github project on your raspberry:
 
 `git clone https://github.com/wimpysworld/desktopify.git`
