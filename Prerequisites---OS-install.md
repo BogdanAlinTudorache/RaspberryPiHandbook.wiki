@@ -32,7 +32,7 @@ Or simply run(on Mac or Linux):
 
 `$ sudo apt install rpi-imager` 
 
-2. Open the app and select "Choose OS" 
+2. Open the app and select "Choose OS". Ubuntu -> Ubuntu Server
 <img src="http://drive.google.com/uc?export=view&id=1wOesMf24xKRmXT3PcUlpVRNkgIgsaHRb" width="600" height="300" alt="RaspberryImagerDrive">
 
 
