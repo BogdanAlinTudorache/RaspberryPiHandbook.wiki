@@ -34,9 +34,7 @@ b. I for one will only be installing the following, but if you wish to have all 
 
 **!!** You will be prompted some options and in order to configure the installation correct please choose `apache2`
 
-In order to do so:  
-
-Hit **SPACE**, **TAB**, and then **ENTER** to select Apache. 
+In order to do so: Hit **SPACE**, **TAB**, and then **ENTER** to select Apache. 
 
 When the prompt appears, although it might seem that _apache2_ is selected, it is `only` highlighted and `SPACE` must be `pressed`.
 
