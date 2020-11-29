@@ -28,7 +28,7 @@
 
 **F.** [Install MySQL](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Install-MySQL)
 
-**G.** Install phpMyAdmin
+**G.**  [Install phpMyAdmin](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Install-phpMyAdmin)
 
 
 
