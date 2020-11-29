@@ -62,7 +62,7 @@ reply: `$ 192.168.x.x`
 
 Now we form our link->  https://192.168.x.x/phpmyadmin then paste this into browser (default should be Firefox)
 
-Then just type in your user and password (_et voila_).
+Type in your user and password _et voila_.
 
 [ INSERT PRINTSCREEN LATER] 
 
