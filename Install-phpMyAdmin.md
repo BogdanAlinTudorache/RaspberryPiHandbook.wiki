@@ -46,5 +46,19 @@ c. Last step is to restart Apache so that all changes take effect:
 
 Now our software is installed and configured to work with Apache, and we can login with our dummy MySQL user: `username`.
 
-## B. Securing phpMyAdmin instance _(to be tested)_
+## B. Logging in
+
+Although many think this is self explanatory, i've taken the liberty to emphasise a bit more on the matter:
+
+phpMyAdmin can be accessed though the web interface at: `https://your_domain_or_IP/phpmyadmin` , but how do we find our domain address?
+
+Well that is oh, so simple when having the right tools:
+
+open a terminal (CONTROL+T) and type the below shortcut:
+`$ ifconfig | grep 'inet' | grep -Fv 127.0.0.1 | awk ' FNR==5 {print $2}'`
+
+answer: `$ 192.168.x.x`
+
+thus we get our link->  https://192.168.x.x/phpmyadmin -> paste this into your Firefox browser
+## C. Securing phpMyAdmin instance _(to be tested)_
 
