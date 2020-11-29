@@ -53,8 +53,9 @@ Although many think this is self explanatory, i've taken the liberty to emphasis
 phpMyAdmin can be accessed though the web interface at: `https://your_domain_or_IP/phpmyadmin` , but how do we find our domain address?
 
 Well that is oh, so simple when having the right tools:
+We can use any number of commands (hostname, ip addr ) we can even go to Settings to [find](https://phoenixnap.com/kb/how-to-find-ip-address-linux) our our ip address but for the purpose of oversimplification see below
+Open a terminal (CONTROL+T) and type the below shortcut:
 
-open a terminal (CONTROL+T) and type the below shortcut:
 `$ ifconfig | grep 'inet' | grep -Fv 127.0.0.1 | awk ' FNR==5 {print $2}'`
 
 answer: `$ 192.168.x.x`
