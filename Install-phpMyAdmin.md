@@ -61,6 +61,7 @@ Open a terminal (CONTROL+T) and type:
 reply: `$ 192.168.x.x`
 
 thus we get our link->  https://192.168.x.x/phpmyadmin -> paste this into your Firefox browser
+
 Then just type in your user and password (_et voila_).
 
 [ INSERT PRINTSCREEN LATER] 
