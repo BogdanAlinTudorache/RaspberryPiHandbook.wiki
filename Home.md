@@ -4,13 +4,13 @@
 ## Chapters
 ***
 
-**[A. Hardware specifications](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Hardware-specs)**
+**[A. Hardware specifications](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/A.-Hardware-specs)**
 
     a. Raspberry Pi 4
 
     b. Overclocking
 
-**[B. Prerequisites - OS Install](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Prerequisites---OS-install)**
+**[B. Prerequisites - OS Install](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/B.-Prerequisites---OS-install)**
 
     a. Raspberry Pi Imager
 
@@ -22,13 +22,13 @@
 
 **C. Booting from SSD (_to be created_)**
 
-**[D. Install Ubuntu Desktop (with Desktopify)](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Install-Ubuntu-Desktop)**
+**[D. Install Ubuntu Desktop (with Desktopify)](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/D.-Install-Ubuntu-Desktop)**
 
-**[E. Prerequisites - Software Install](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Prerequisites---Software-Install)**
+**[E. Prerequisites - Software Install](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/E.-Prerequisites---Software-Install)**
 
-**[F. Install MySQL](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Install-MySQL)**
+**[F. Install MySQL](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/F.-Install-MySQL)**
 
-**[G. Install phpMyAdmin](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Install-phpMyAdmin)**
+**[G. Install phpMyAdmin](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/G.-Install-phpMyAdmin)**
 
 
 
