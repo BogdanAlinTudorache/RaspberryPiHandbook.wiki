@@ -9,3 +9,42 @@ The software provides important security features such as:
 * handling authentication through MySQL credentials
 
 * executing and returning results for nominal SQL queries  
+
+## A. Installing phpMyAdmin
+
+a. First we will make sure that all packages are up to date:
+
+`$ sudo apt update`
+
+Secondly we can install phpmyadmin but we can also install a few other extensions that will help in performing certain functionalities and improve performance.
+
+* `php-mbstring`  - module for managing non-ASCII strings and converting strings to different encodings
+
+* `php-zip` - extension that support uploading _.zip _files to phpMyAdmin
+
+* `php-gd` - enables support for the [GD Graphics Library](https://en.wikipedia.org/wiki/GD_Graphics_Library) 
+
+* `php-json` - provides PHP with support for JSON serialization
+
+* `php-curl` - alows PHP to interact with different kinds of servers using different protocols
+
+b. I for one will only be installing the following, but if you wish to have all install, just add them at the end (followed ofcourse by a space):
+
+`$ sudo apt install phpmyadmin php-mbstring php-gd php-curl`
+
+**!!** You will be prompted some options and in order to configure the installation correct please choose `apache2`
+
+In order to do so:  
+
+Hit **SPACE**, **TAB**, and then **ENTER** to select Apache. 
+
+When the prompt appears, although it might seem that _apache2_ is selected, it is `only` highlighted and `SPACE` must be `pressed`.
+
+c. Last step is to restart Apache so that all changes take effect:
+
+`sudo systemctl restart apache2`
+
+Now our software is installed and configured to work with Apache, and we can login with our dummy MySQL user: `username`.
+
+## B. Securing phpMyAdmin instance _(to be tested)_
+
