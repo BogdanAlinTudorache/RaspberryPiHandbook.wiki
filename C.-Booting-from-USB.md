@@ -12,9 +12,9 @@ Keep in mind that we already have Ubuntu installed on the memory card. I think w
 
 2. **Update** your OS and firmware (if done recently, you can skip this step)
 ```
-    sudo apt update
-    sudo apt full-upgrade
-    sudo rpi-update
+    $sudo apt update
+    $sudo apt full-upgrade
+    $sudo rpi-update
 ```
 
 3. **Reboot** the Raspberry Pi
@@ -24,7 +24,7 @@ Keep in mind that we already have Ubuntu installed on the memory card. I think w
 
 4. **Install** the **latest bootloader** 
 ```
-sudo rpi-eeprom-update -d -a
+    $sudo rpi-eeprom-update -d -a
 ```
 
 5. **Reboot** the raspberry again
@@ -32,7 +32,7 @@ sudo rpi-eeprom-update -d -a
 6. **Launch** raspi-config
 
 ````
-    sudo rpi-eeprom-update -d -a
+    $sudo rpi-eeprom-update -d -a
 ````
 
 7. Select **Boot Options** (3) (then press _Enter_)
