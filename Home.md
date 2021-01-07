@@ -18,7 +18,7 @@
 
     c. Overclocking (optional)
 
-    d. Headless (alternative)
+    d. Headless (WIP)
 
 **[C. Booting from SSD (WIP)](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/C.-Booting-from-SSD)**
 
