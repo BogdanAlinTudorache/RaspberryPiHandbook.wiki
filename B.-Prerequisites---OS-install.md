@@ -155,7 +155,7 @@ To save: `CONTROL+X` and _Yes_.
 
 ***
 
-### C.2. Firmware warning icons
+## C.2. Firmware warning icons
 
 Keeping it plain and simple, we have 3 possibilities, _from left to right_:
 
@@ -172,3 +172,11 @@ i.    If the temperature of the SoC is between 80°C and 85°C, this icon is dis
 ii.  If the temperature of the SoC is above 85°C, this icon is displayed. The ARM cores will be throttled back in an attempt to reduce the core temperature.
 
 iii. If the power supply to the Pi drops below 4.63 V (+/-5%), this lightning bolt icon is displayed.
+
+# D. Headless
+
+* What does `headless` mean?
+In simple terms: accessing the raspberry pi without any peripherals (no monitor, no keyboard, no mouse - but that was a given since we have't installed the Ubuntu Desktop, yet).
+* How do we access the board then?
+Again, extremely simple: through an ethernet cable or even Wifi (as our model has a built in module, both for eth and wifi).
+## D.1. Enable ssh
