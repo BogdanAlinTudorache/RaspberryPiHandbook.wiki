@@ -194,7 +194,9 @@ iii. If the power supply to the Pi drops below 4.63 V (+/-5%), this lightning 
 
 ## D.1. Enable ssh
 
-The way we enable [ssh](https://www.ssh.com/ssh/) is by creating an empty file named "ssh" (!with no extension), as previously mentioned in the root/ directory. During the first boot, when it sees "ssh" the operating system (Ubuntu Server) will allow us to remotely access the command line from our board.
+The way we enable [ssh](https://www.ssh.com/ssh/) is by creating an empty file named "ssh" (!with no extension), as previously mentioned in the root/ directory. 
+
+During the first boot, when it sees "ssh" the operating system (Ubuntu Server) will allow us to remotely access the command line from our board.
 
 _Mac instructions_
 
