@@ -177,19 +177,33 @@ iii. If the power supply to the Pi drops below 4.63 V (+/-5%), this lightning 
 
 * **What** does `headless` mean?
 
-In simple terms: accessing the raspberry pi without any peripherals (no monitor, no keyboard, no mouse - but that was a given since we have't installed the Ubuntu Desktop, yet).
+    In simple terms: accessing the raspberry pi without any peripherals (no monitor, no keyboard, no mouse - but that was a given since we have't installed the Ubuntu Desktop, yet).
 
 * **How** do we access the board then?
 
-Again, extremely simple: through an ethernet cable or even Wifi (as our model has a built in module, both for eth and wifi).
+    Again, extremely simple: through an ethernet cable or even Wifi (as our model has a built in module, both for eth and wifi).
 
 * **When** should this configuration take place?
 
-After burning the image we must _Enable ssh_ and create network details file.
+    After burning the image we must _Enable ssh_ and create network details file.
 
 * **Where** should we do this?
 
-The _ssh_ file is created in the **boot/** directory.
-The _wpa_supplicant.conf_ is created and configured in **boot/root/**
+    The _ssh_ file is created in the **boot/** directory.
+    The _wpa_supplicant.conf_ is created and configured in **boot/root/**
 
 ## D.1. Enable ssh
+
+The way we enable [ssh](https://www.ssh.com/ssh/) is by creating an empty file named "ssh" (!with no extension), as previously mentioned in the root/ directory. During the first boot, when it sees "ssh" the operating system (Ubuntu Server) will allow us to remotely access the command line from our board.
+
+_Mac instructions_
+
+    touch /Volumes/boot/ssh
+
+_Windows instructions_
+
+* Open Notepad (or Notepad++ or any text editor you desire)
+* In a new file put in one space and nothing more
+* Click File / Save As … [ Be sure to set Save as type to All Files (so the file is NOT saved with a .txt extension) ]
+* Name the file ssh and save it
+* Close
