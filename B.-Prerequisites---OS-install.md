@@ -237,7 +237,7 @@ network={
 }
 ```
 
-<img src="http://drive.google.com/uc?export=view&id=1IW-uzmDoOC6U3EZLOiKLAK2uqhjGheSy" width="280" height="220" alt="Headless_wifi">
+<img src="http://drive.google.com/uc?export=view&id=1IW-uzmDoOC6U3EZLOiKLAK2uqhjGheSy" width="500" height="300" alt="Headless_wifi">
 
 
 
