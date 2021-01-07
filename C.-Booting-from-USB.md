@@ -23,6 +23,9 @@ Keep in mind that we already have Ubuntu installed on the memory card. I think w
 ```
 
 4. **Install** the **latest bootloader** 
+```
+sudo rpi-eeprom-update -d -a
+```
 
 5. **Reboot** the raspberry again
 
