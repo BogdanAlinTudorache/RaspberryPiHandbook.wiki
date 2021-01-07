@@ -44,20 +44,33 @@ Keep in mind that we already have Ubuntu installed on the memory card. I think w
 < image to follow >
 
 9. Select **Latest** and then **OK**
+
 < image to follow >
 
 10. Select **No** to use latest boot ROM, then **press OK**
 
+< image to follow >
+
 11. Select **Boot Order** and press **Enter**
+
+< image to follow >
 
 12. Select **USB Boot**,  then choose **OK**
 
+< image to follow >
+
 13. Select **Finish**, but do not reboot (select **No**) 
+
+< image to follow >
 
 14. If you do not have Ubuntu already installed on the USB drive -> **Launch** SD Card Copier (the usb device should be connected to the raspberry using USB 3 port)
 
+< image to follow >
+
 15. Select the Copy from Device (micro SD card) and the Copy to Device (flash drive, HDD or SDD).
 Click **Start**, the process should take about 10m.
+
+< image to follow >
 
 16. Shut down the Raspberry
 
