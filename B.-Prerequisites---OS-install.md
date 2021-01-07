@@ -242,3 +242,8 @@ network={
 
 
 ## D.3. Connecting to board
+
+_Easy peasy, nice and easy!_
+
+Now that we have ssh enabled we can either:
+* plug in an Ethernet cable in our laptop/pc and in Raspberry's RJ45 network drive adapter then ssh pi@ubuntu or ssh pi@ubuntu
