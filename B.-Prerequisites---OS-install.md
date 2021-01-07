@@ -175,8 +175,21 @@ iii. If the power supply to the Pi drops below 4.63 V (+/-5%), this lightning 
 
 # D. Headless
 
-* What does `headless` mean?
+* **What** does `headless` mean?
+
 In simple terms: accessing the raspberry pi without any peripherals (no monitor, no keyboard, no mouse - but that was a given since we have't installed the Ubuntu Desktop, yet).
-* How do we access the board then?
+
+* **How** do we access the board then?
+
 Again, extremely simple: through an ethernet cable or even Wifi (as our model has a built in module, both for eth and wifi).
+
+* **When** should this configuration take place?
+
+After burning the image we must _Enable ssh_ and create network details file.
+
+* **Where** should we do this?
+
+The _ssh_ file is created in the **boot/** directory.
+The _wpa_supplicant.conf_ is created and configured in **boot/root/**
+
 ## D.1. Enable ssh
