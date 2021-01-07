@@ -20,7 +20,7 @@
 
     d. Headless (alternative)
 
-**C. Booting from SSD (_to be created_)**
+**[C. Booting from SSD (WIP)](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/C.-Booting-from-SSD) **
 
 **[D. Install Ubuntu Desktop (with Desktopify)](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/D.-Install-Ubuntu-Desktop)**
 
