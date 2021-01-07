@@ -209,3 +209,36 @@ _Windows instructions_
 * Click File / Save As … [ Be sure to set Save as type to All Files (so the file is NOT saved with a .txt extension) ]
 * Name the file ssh and save it
 * Close
+
+
+## D.2. Headless Wi-Fi
+
+Setting up the Wi-fi connection on our board is again a simple task, we have to create a file, name it: _wpa_supplicant.conf_, and as previously stated, place it under the boot/root/ directory.
+
+This can be done through normal text editor or through command line with [vim](https://www.keycdn.com/blog/vim-commands) .
+
+
+wpa_supplicant.conf : 
+ ```
+country=NL # your country
+
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+
+update_config=1
+
+network={
+
+    scan_ssid=1
+
+    ssid="your_wifi_ssid" # your network name
+
+    psk="your_wifi_password" # your network password
+
+}
+```
+
+<img src="http://drive.google.com/uc?export=view&id=1IW-uzmDoOC6U3EZLOiKLAK2uqhjGheSy" width="280" height="220" alt="Headless_wifi">
+
+
+
+## D.3. Connecting to board
