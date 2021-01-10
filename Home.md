@@ -20,7 +20,7 @@
 
     d. Headless (WIP)
 
-**[C. Booting from USB (WIP)](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/C.-Booting-from-USB)**
+**[C. Booting from USB](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/C.-Booting-from-USB)**
 
 **[D. Install Ubuntu Desktop (with Desktopify)](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/D.-Install-Ubuntu-Desktop)**
 
