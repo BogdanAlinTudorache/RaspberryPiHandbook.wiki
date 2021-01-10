@@ -11,6 +11,7 @@ Keep in mind that we already have Ubuntu installed on the memory card. I think w
 
 > PREREQUISITES
 Raspbian OS -  the only stable way to boot from USB is to have an micro SD card with the original operating system installed and an USB device with Ubuntu installed.
+
 _[Side story]_ [Install rpi-eeprom](https://askubuntu.com/questions/1253070/raspberry-pi-4-firmware-upgrade-eeprom-over-ubuntu-20-04) 
 
 rpi-eeprom - is a library that we will use to clone our card onto the USB drive
