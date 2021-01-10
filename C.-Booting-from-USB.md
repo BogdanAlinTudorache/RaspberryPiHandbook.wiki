@@ -8,6 +8,14 @@ Again depending on whether we're using a flash drive, or HDD or SDD we can go up
 
 Keep in mind that we already have Ubuntu installed on the memory card. I think we can also directly on an USB Storage Drive but for that we would need to start the process from scratch going back to the imager (more details [here](https://www.raspberrypi.org/forums/viewtopic.php?t=278791) ).
 
+
+> PREREQUISITES
+Raspbian OS -  the only stable way to boot from USB is to have an micro SD card with the original operating system installed and an USB device with Ubuntu installed.
+_[Side story]_ [Install rpi-eeprom](https://askubuntu.com/questions/1253070/raspberry-pi-4-firmware-upgrade-eeprom-over-ubuntu-20-04) 
+
+rpi-eeprom - is a library that we will use to clone our card onto the USB drive
+
+
 1. **Boot** from your standard microSD card
 
 2. **Update** your OS and firmware (if done recently, you can skip this step)
@@ -22,18 +30,13 @@ Keep in mind that we already have Ubuntu installed on the memory card. I think w
     $sudo reboot
 ```
 
-_[Side story]_ Install rpi-eeprom 
-
-rpi-eeprom - is a library that we will use to clone our card onto the USB drive
-
-
-
 4. **Install** the **latest bootloader** 
 ```
     $sudo rpi-eeprom-update -d -a
 ```
 
 5. **Reboot** the raspberry again
+
 
 6. **Launch** raspi-config
 
@@ -43,40 +46,22 @@ rpi-eeprom - is a library that we will use to clone our card onto the USB drive
 
 7. Select **Boot Options** (3) (then press _Enter_)
 
-< image to follow >
-
 8. Select **Boot ROM Version** (then _Enter_)
-
-< image to follow >
 
 9. Select **Latest** and then **OK**
 
-< image to follow >
-
 10. Select **No** to use latest boot ROM, then **press OK**
-
-< image to follow >
 
 11. Select **Boot Order** and press **Enter**
 
-< image to follow >
-
 12. Select **USB Boot**,  then choose **OK**
-
-< image to follow >
 
 13. Select **Finish**, but do not reboot (select **No**) 
 
-< image to follow >
-
 14. If you do not have Ubuntu already installed on the USB drive -> **Launch** SD Card Copier (the usb device should be connected to the raspberry using USB 3 port)
-
-< image to follow >
 
 15. Select the Copy from Device (micro SD card) and the Copy to Device (flash drive, HDD or SDD).
 Click **Start**, the process should take about 10m.
-
-< image to follow >
 
 16. Shut down the Raspberry
 
