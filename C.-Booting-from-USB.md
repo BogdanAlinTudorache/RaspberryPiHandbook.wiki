@@ -22,6 +22,12 @@ Keep in mind that we already have Ubuntu installed on the memory card. I think w
     $sudo reboot
 ```
 
+_[Side story]_ Install rpi-eeprom 
+
+rpi-eeprom - is a library that we will use to clone our card onto the USB drive
+
+
+
 4. **Install** the **latest bootloader** 
 ```
     $sudo rpi-eeprom-update -d -a
