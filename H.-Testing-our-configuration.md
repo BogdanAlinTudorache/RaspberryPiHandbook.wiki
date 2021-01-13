@@ -6,11 +6,11 @@ We must install `speedtest-cli`.
 > $pip install speedtest-cli
 
 
-<img alt="Speedtest" src="http://drive.google.com/uc?export=view&id=18CYbroi_Y2UmD1KaGb3ljC-mz-lEiB1E" width=500 height=350>
+<img alt="Speedtest" src="http://drive.google.com/uc?export=view&id=18CYbroi_Y2UmD1KaGb3ljC-mz-lEiB1E" width=600 height=350>
 
 > $speedtest-cli --share
 
-<img alt="Speedtest_result" src="http://drive.google.com/uc?export=view&id=1Scp1Jt3YSG38XM0JE58-HmJyHkkiAHv1" width=500 height=350>
+<img alt="Speedtest_result" src="http://drive.google.com/uc?export=view&id=1Scp1Jt3YSG38XM0JE58-HmJyHkkiAHv1" width=600 height=350>
 
 Share the results! 🥇 
 
