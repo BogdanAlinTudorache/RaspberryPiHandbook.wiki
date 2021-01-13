@@ -10,7 +10,9 @@ We must install `speedtest-cli`.
 
 > $speedtest-cli --share
 
-<img alt="Speedtest_result" src="http://drive.google.com/uc?export=view&id=1Scp1Jt3YSG38XM0JE58-HmJyHkkiAHv1" width=700 height=250>
+<img alt="Speedtest_result" src="http://drive.google.com/uc?export=view&id=1Scp1Jt3YSG38XM0JE58-HmJyHkkiAHv1" width=800 height=230>
+
+
 
 
 Share the results! 🥇 
