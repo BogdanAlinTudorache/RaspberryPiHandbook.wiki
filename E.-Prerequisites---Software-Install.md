@@ -12,6 +12,10 @@ What we're installing:
 
 * Net-Tools
 
+* Synapse
+
+* Htop
+
 * Linux Tweaks
 
 * Python Package Manager
