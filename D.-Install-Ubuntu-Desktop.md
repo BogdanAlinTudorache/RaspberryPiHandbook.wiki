@@ -46,5 +46,13 @@ Once that is done run: `sudo restart` and you'll be prompted to the login window
 
 ***
 
+Once you've logged in try:
+
+> $neofetch
+
+
+<img alt="Neofetch" src="http://drive.google.com/uc?export=view&id=1cn-brVYQLFmxKZeSY5Hzjj_vHXJIbEdg" width=500 height=300>
+
+
 
 [Desktopify Project](https://github.com/wimpysworld/desktopify)
