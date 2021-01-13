@@ -16,10 +16,25 @@ We must install `speedtest-cli`.
 
 
 
-
 Share the results! 🥇 
 
 <img alt="Speedtest_result" src="http://drive.google.com/uc?export=view&id=1oVr0fJW0fA8jG1skDgwYLHTUiKtwTYHa" width=500 height=350>
+
+
+
+# B. Hard drive
+
+Or in our case micro SD card, but it can also be SSD, HDD, flash, the commands are the same.
+
+
+Benchmark:
+<img alt="benchmark" src="http://drive.google.com/uc?export=view&id=1e2pOkUEFPQk1v0x4W6vC33Lqt74rPS4G" width=500 height=350>
+
+Test results:
+
+<img alt="w_r_results" src="http://drive.google.com/uc?export=view&id=1zyjGVOofdxDTazSONnL9SjW1E-0PNMo8" width=500 height=350>
+
+
 
 
 
