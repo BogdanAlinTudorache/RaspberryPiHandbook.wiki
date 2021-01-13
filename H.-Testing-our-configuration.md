@@ -15,5 +15,8 @@ We must install `speedtest-cli`.
 
 Share the results! 🥇 
 
-<img alt="Speedtest_result" src="https://www.speedtest.net/result/10743602073.png" width=500 height=350>
+<img alt="Speedtest_result" src="http://drive.google.com/uc?export=view&id=1CqH068D4uqL0_JuWwfZhiclbN8pR8_h1" width=500 height=350>
+
+
+
 
