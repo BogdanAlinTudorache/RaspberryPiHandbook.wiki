@@ -30,5 +30,7 @@
 
 **[G. Install phpMyAdmin](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/G.-Install-phpMyAdmin)**
 
+**[H. Testing our configuration](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/H.-Testing-our-configuration)**
+
 
 
