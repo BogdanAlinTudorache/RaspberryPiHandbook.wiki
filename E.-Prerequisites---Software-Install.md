@@ -14,6 +14,8 @@ What we're installing:
 
 * Synapse
 
+* VIM
+
 * Htop
 
 * OpenSSH
