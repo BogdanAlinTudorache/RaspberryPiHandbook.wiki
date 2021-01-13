@@ -16,6 +16,8 @@ What we're installing:
 
 * Htop
 
+* OpenSSH
+
 * Linux Tweaks
 
 * Python Package Manager
