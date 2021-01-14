@@ -51,8 +51,8 @@ Once you've logged in try:
 > $neofetch
 
 
-<img alt="Neofetch" src="http://drive.google.com/uc?export=view&id=1cn-brVYQLFmxKZeSY5Hzjj_vHXJIbEdg" width=500 height=300>
 
+![Neofetch](http://drive.google.com/uc?export=view&id=1cn-brVYQLFmxKZeSY5Hzjj_vHXJIbEdg) 
 
 
 [Desktopify Project](https://github.com/wimpysworld/desktopify)
