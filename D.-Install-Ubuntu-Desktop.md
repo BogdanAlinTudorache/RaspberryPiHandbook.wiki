@@ -83,4 +83,16 @@ over_voltage=5
 arm_freq=2000
 ```
 
-[Desktopify Project](https://github.com/wimpysworld/desktopify)
+Your _config.txt_ should look something like this:
+
+
+![ubuntu_config](http://drive.google.com/uc?export=view&id=1EvK69PeaYJo1Kf1j5VOqOKqPw3J-OHHr) 
+
+Ta-DAA!!
+
+🔥🔥🔥Neofetch updated to:🔥🔥🔥
+
+![Neofetch_update](http://drive.google.com/uc?export=view&id=1xqtUQxZGtZWXvwcxi0a1oQ5fAz-zN-bA) 
+
+
+🤓[Desktopify Project](https://github.com/wimpysworld/desktopify)
