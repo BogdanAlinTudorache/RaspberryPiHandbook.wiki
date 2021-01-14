@@ -27,7 +27,26 @@ Share the results! 🥇
 
 Or in our case micro SD card, but it can also be SSD, HDD, flash, the commands are the same.
 
+## B.1.CLI
 
+We will run the following command lines either via terminal or via ssh.
+
+### Server throughput - _write speed_ 
+
+> $ dd if=/dev/zero of=/tmp/test1.img bs=1G count=1 oflag=dsync
+
+### Server latency 
+
+> $ dd if=/dev/zero of=/tmp/test2.img bs=512 count=1000 oflag=dsync
+
+results: 
+
+![write_speed](http://drive.google.com/uc?export=view&id=xxx) 
+
+![latency](http://drive.google.com/uc?export=view&id=xxx) 
+
+
+## B.2.Disks
 We can also use the built in utility that Ubuntu offers. Search for _Disks_ ,  choose your drive (in our case SD card reader), click on the _Settings_ icon, then _Benchmark Partition..._.
 
 Benchmark:
