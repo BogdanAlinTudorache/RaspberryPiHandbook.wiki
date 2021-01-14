@@ -55,4 +55,32 @@ Once you've logged in try:
 ![Neofetch](http://drive.google.com/uc?export=view&id=1cn-brVYQLFmxKZeSY5Hzjj_vHXJIbEdg) 
 
 
+**WAIT!**
+
+I'm not sure you noticed but in the neofetch photo there are only 1.5Ghz on the CPU, how can that be!?
+
+Well the answer is simple, I reinstalled the OS and forgot to overclock... I know, I know, stupid me!
+
+Luckily, that is not the end it, we don't have to go over the same process again to overclock, we simply gave to edit again the config.txt, but with a twist!
+
+We won't find the config file in boot anymore, there are other configs over there but make sure not to touch them!! 
+
+Please go to: _/boot/firmware_ , there we will sudo edit the file.
+
+> $ sudo vi /boot/firmware/config.txt
+
+Then we should write the establishment of overclocking on the bottom.
+
+code: 
+
+```
+enable_uart=1
+cmdline=cmdline.txt
+
+include syscfg.txt
+include usercfg.txt
+over_voltage=5
+arm_freq=2000
+```
+
 [Desktopify Project](https://github.com/wimpysworld/desktopify)
