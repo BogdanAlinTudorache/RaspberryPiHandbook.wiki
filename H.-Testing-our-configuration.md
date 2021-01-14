@@ -1,5 +1,3 @@
-_issues with github and google drive displaying photos_
-
 # A. Internet speed test
 
 
@@ -7,10 +5,10 @@ We must install `speedtest-cli`.
 
 > $pip install speedtest-cli
 
+<!-- old links
+<img alt="Speedtest" src="http://drive.google.com/uc?export=view&id=18CYbroi_Y2UmD1KaGb3ljC-mz-lEiB1E" width=700 height=250> -->
 
-<!-- <img alt="Speedtest" src="http://drive.google.com/uc?export=view&id=18CYbroi_Y2UmD1KaGb3ljC-mz-lEiB1E" width=700 height=250> -->
-
-![Speedtest](http://drive.google.com/uc?export=view&id=18CYbroi_Y2UmD1KaGb3ljC-mz-lEiB1E) 
+![speedtest](http://drive.google.com/uc?export=view&id=18CYbroi_Y2UmD1KaGb3ljC-mz-lEiB1E) 
 
 
 > $speedtest-cli --share
@@ -29,6 +27,8 @@ Share the results! 🥇
 
 Or in our case micro SD card, but it can also be SSD, HDD, flash, the commands are the same.
 
+
+We can also use the built in utility that Ubuntu offers. Search for _Disks_ ,  choose your drive (in our case SD card reader), click on the _Settings_ icon, then _Benchmark Partition..._.
 
 Benchmark:
 
