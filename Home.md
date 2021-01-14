@@ -6,9 +6,8 @@
 
 **[A. Hardware specifications](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/A.-Hardware-specs)**
 
-    a. Raspberry Pi 4
+    Raspberry Pi 4
 
-    b. Overclocking
 
 **[B. Prerequisites - OS Install](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/B.-Prerequisites---OS-install)**
 
@@ -22,6 +21,8 @@
 
 **[C. Booting from USB](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/C.-Booting-from-USB)**
 
+**[D. Install Ubuntu Desktop (with Desktopify)](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/D.-Install-Ubuntu-Desktop)**
+
 
     a. Booting from SD
 
@@ -29,8 +30,6 @@
 
     c. WAIT!
 
-
-**[D. Install Ubuntu Desktop (with Desktopify)](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/D.-Install-Ubuntu-Desktop)**
 
 **[E. Prerequisites - Software Install](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/E.-Prerequisites---Software-Install)**
 
