@@ -1,4 +1,4 @@
-~issues with github and google drive displaying photos~
+_issues with github and google drive displaying photos_
 
 # A. Internet speed test
 
