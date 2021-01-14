@@ -1,5 +1,5 @@
 ***
-#         The complete Raspberry Pi Handbook
+#         The complete Raspberry Pi Handbook 💻
 ***
 ## Chapters
 ***
@@ -34,10 +34,32 @@
 **[E. Prerequisites - Software Install](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/E.-Prerequisites---Software-Install)**
 
 **[F. Install MySQL](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/F.-Install-MySQL)**
+ 
+
+    a. Installing MySQL
+
+    b. Configuring MySQL
+
+    c. User creation
+
+    d. Connecting
+
 
 **[G. Install phpMyAdmin](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/G.-Install-phpMyAdmin)**
 
+    a. Installing phpMyAdmin
+
+    b. Logging in
+
+    c. Securing (WIP)
+
+
 **[H. Testing our configuration](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/H.-Testing-our-configuration)**
+
+    a. Internet
+
+    b. Drive
+
 
 
 
