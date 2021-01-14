@@ -8,21 +8,22 @@ We must install `speedtest-cli`.
 > $pip install speedtest-cli
 
 
-<img alt="Speedtest" src="http://drive.google.com/uc?export=view&id=18CYbroi_Y2UmD1KaGb3ljC-mz-lEiB1E" width=700 height=250>
+<!-- <img alt="Speedtest" src="http://drive.google.com/uc?export=view&id=18CYbroi_Y2UmD1KaGb3ljC-mz-lEiB1E" width=700 height=250> -->
 
+![Speedtest](http://drive.google.com/uc?export=view&id=18CYbroi_Y2UmD1KaGb3ljC-mz-lEiB1E) 
 
 
 > $speedtest-cli --share
 
-<img alt="Speedtest_result" src="http://drive.google.com/uc?export=view&id=1Scp1Jt3YSG38XM0JE58-HmJyHkkiAHv1" width=800 height=230>
+<!-- <img alt="Speedtest_result" src="http://drive.google.com/uc?export=view&id=1Scp1Jt3YSG38XM0JE58-HmJyHkkiAHv1" width=800 height=230> -->
 
-
+![Speedtest_result](http://drive.google.com/uc?export=view&id=1Scp1Jt3YSG38XM0JE58-HmJyHkkiAHv1) 
 
 Share the results! 🥇 
 
-<img alt="Speedtest_result" src="http://drive.google.com/uc?export=view&id=1oVr0fJW0fA8jG1skDgwYLHTUiKtwTYHa" width=500 height=350>
+<!-- <img alt="share_results" src="http://drive.google.com/uc?export=view&id=1oVr0fJW0fA8jG1skDgwYLHTUiKtwTYHa" width=500 height=350> -->
 
-
+![share_results](http://drive.google.com/uc?export=view&id=1oVr0fJW0fA8jG1skDgwYLHTUiKtwTYHa) 
 
 # B. Hard drive
 
@@ -31,11 +32,14 @@ Or in our case micro SD card, but it can also be SSD, HDD, flash, the commands a
 
 Benchmark:
 
-<img alt="benchmark" src="http://drive.google.com/uc?export=view&id=1e2pOkUEFPQk1v0x4W6vC33Lqt74rPS4G" width=500 height=350>
+<!--- <img alt="benchmark" src="http://drive.google.com/uc?export=view&id=1e2pOkUEFPQk1v0x4W6vC33Lqt74rPS4G" width=500 height=350> --->
+
+![benchmark](http://drive.google.com/uc?export=view&id=1e2pOkUEFPQk1v0x4W6vC33Lqt74rPS4G) 
 
 Test results:
 
-<img alt="w_r_results" src="http://drive.google.com/uc?export=view&id=1zyjGVOofdxDTazSONnL9SjW1E-0PNMo8" width=500 height=350>
+![test_results](http://drive.google.com/uc?export=view&id=1zyjGVOofdxDTazSONnL9SjW1E-0PNMo8)
+
 
 
 
