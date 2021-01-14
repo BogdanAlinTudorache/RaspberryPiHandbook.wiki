@@ -28,6 +28,7 @@ Or in our case micro SD card, but it can also be SSD, HDD, flash, the commands a
 
 
 Benchmark:
+
 <img alt="benchmark" src="http://drive.google.com/uc?export=view&id=1e2pOkUEFPQk1v0x4W6vC33Lqt74rPS4G" width=500 height=350>
 
 Test results:
