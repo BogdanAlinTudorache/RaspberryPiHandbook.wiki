@@ -22,6 +22,14 @@
 
 **[C. Booting from USB](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/C.-Booting-from-USB)**
 
+
+    a. Booting from SD
+
+    b. Desktopify
+
+    c. WAIT!
+
+
 **[D. Install Ubuntu Desktop (with Desktopify)](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/D.-Install-Ubuntu-Desktop)**
 
 **[E. Prerequisites - Software Install](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/E.-Prerequisites---Software-Install)**
