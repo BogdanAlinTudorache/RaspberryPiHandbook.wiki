@@ -34,7 +34,8 @@ Or simply run(on Mac or Linux):
 2. Open the app and select "Choose OS". Ubuntu -> Ubuntu Server 20.10 64bit for arm64
 ![raspberry_pi_imager](http://drive.google.com/uc?export=view&id=12CVAA8yW2I2o7jSLaKJuxRIZ6gKue_Lc)  
 
-![ubuntu_server_64_arm](http://drive.google.com/uc?export=view&id=/1lqqU7Bq3MvsldrqxjoibjWFtYLHXir4H)  
+![ubuntu_server_64_arm](http://drive.google.com/uc?export=view&id=1lqqU7Bq3MvsldrqxjoibjWFtYLHXir4H)  
+https://drive.google.com/file/d/1lqqU7Bq3MvsldrqxjoibjWFtYLHXir4H/view?usp=sharing
 
 
 3. Chose SD card 
