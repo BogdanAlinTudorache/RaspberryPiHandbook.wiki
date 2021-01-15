@@ -26,7 +26,6 @@ I will talk about 2 options although I'm positive there are others. Both are pre
 
 Depending on the operating system you're using chose one of the 3 from this downloads page: [Raspberry Software](https://www.raspberrypi.org/software/).
 
-
 ![RaspberryImagerDrive](http://drive.google.com/uc?export=view&id=1cpUXIim5ILVrG7jvvgcm_nJ8Dx4y0PO) 
 
 Or simply run(on Mac or Linux): 
