@@ -41,9 +41,9 @@ We will run the following command lines either via terminal or via ssh.
 
 results: 
 
-![write_speed](http://drive.google.com/uc?export=view&id=xxx) 
+![write_speed_latency](http://drive.google.com/uc?export=view&id=1wgs7GFQguRvJtePjk0UAYcLGB7qX7ZBW) 
 
-![latency](http://drive.google.com/uc?export=view&id=xxx) 
+<!-- ![latency](http://drive.google.com/uc?export=view&id=xxx)  -->
 
 
 ## B.2.Disks
