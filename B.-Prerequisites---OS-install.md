@@ -37,9 +37,11 @@ Or simply run(on Mac or Linux):
 ![ubuntu_server_64_arm](http://drive.google.com/uc?export=view&id=/1lqqU7Bq3MvsldrqxjoibjWFtYLHXir4H)  
 
 
-3. Chose SD card
+3. Chose SD card 
 
-4. Write
+![choose_generic_mass_card](http://drive.google.com/uc?export=view&id=1KBkYiby6vbp-VGVkEHt8s4dVT4mlovkt)  
+
+4. Write -> Yes
 
 ***
 
