@@ -9,7 +9,8 @@ We must install `speedtest-cli`.
 <img alt="Speedtest" src="http://drive.google.com/uc?export=view&id=18CYbroi_Y2UmD1KaGb3ljC-mz-lEiB1E" width=700 height=250/>
  -->
 
-![speedtest](http://drive.google.com/uc?export=view&id=18CYbroi_Y2UmD1KaGb3ljC-mz-lEiB1E) 
+![speedtest](http://drive.google.com/uc?export=view&id=12CVAA8yW2I2o7jSLaKJuxRIZ6gKue_Lc) 
+
 
 
 > $speedtest-cli --share
