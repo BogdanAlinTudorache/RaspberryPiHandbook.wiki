@@ -31,10 +31,10 @@ Or simply run(on Mac or Linux):
 
 `$ sudo apt install rpi-imager` 
 
-2. Open the app and select "Choose OS". Ubuntu -> Ubuntu Server 20.10 64bit for arm64
+2. Open the app and select "Choose OS". Ubuntu -> Ubuntu Server 20.04 64bit for arm64
 ![raspberry_pi_imager](http://drive.google.com/uc?export=view&id=12CVAA8yW2I2o7jSLaKJuxRIZ6gKue_Lc)  
 
-![ubuntu_server_64_arm](http://drive.google.com/uc?export=view&id=1lqqU7Bq3MvsldrqxjoibjWFtYLHXir4H)  
+![ubuntu_server_64_arm](http://drive.google.com/uc?export=view&id=1HFKEytPpjOX15-ixHVapas3Ry44aOuoZ)  
 
 
 3. Chose SD card 
