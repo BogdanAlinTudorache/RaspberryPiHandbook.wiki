@@ -42,6 +42,15 @@ Run it with sudo:
 
 Insert your password and wait, this should take at least 10-15 minutes.
 
+
+Afterwards to make sure the Linux Tweaks are always working you must add the following lines of code to the end of _.bashrc_:
+
+```
+if [ -f ~/.bash_profile ]; then
+    . ~/.bash_profile
+fi
+```
+
 ***
 
                                                 **Congrats, you're done!**
