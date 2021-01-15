@@ -5,8 +5,9 @@ We must install `speedtest-cli`.
 
 > $pip install speedtest-cli
 
-<!-- old links -->
+<!-- old links
 <img alt="Speedtest" src="http://drive.google.com/uc?export=view&id=18CYbroi_Y2UmD1KaGb3ljC-mz-lEiB1E" width=700 height=250/>
+ -->
 
 ![speedtest](http://drive.google.com/uc?export=view&id=18CYbroi_Y2UmD1KaGb3ljC-mz-lEiB1E) 
 
