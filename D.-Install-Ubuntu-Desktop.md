@@ -55,7 +55,7 @@ Once you've logged in try:
 ![Neofetch](http://drive.google.com/uc?export=view&id=1cn-brVYQLFmxKZeSY5Hzjj_vHXJIbEdg) 
 
 
-**WAIT!**
+## **WAIT!**
 
 I'm not sure you noticed but in the neofetch photo there are only 1.5Ghz on the CPU, how can that be!?
 
