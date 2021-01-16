@@ -84,7 +84,13 @@ Multi-threaded benchmarking can be run by using the following command:
 
 > $ 7z b
 
+Results:
+
 ![multi_thread_cpu_benchmark](http://drive.google.com/uc?export=view&id=1cve6LRLehernSW4FEYheovc8JZTbajww)
+
+
+These results are in million instructions per second (MIPS). And you can compare them with the results of other CPU models on the [7-Zip](https://www.7-cpu.com/) official page.
+
 
 
 
