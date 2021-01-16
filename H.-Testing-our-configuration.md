@@ -47,7 +47,7 @@ results:
 <!-- ![latency](http://drive.google.com/uc?export=view&id=xxx)  -->
 
 
-## B.2.Disks
+## B.2. Storage Drive
 We can also use the built in utility that Ubuntu offers. Search for _Disks_ ,  choose your drive (in our case SD card reader), click on the _Settings_ icon, then _Benchmark Partition..._.
 
 Benchmark:
