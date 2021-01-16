@@ -10,18 +10,19 @@ https://drive.google.com/file/d/1MTHBtw8qCpni3fY49WcYO0zkqkOmIeru/view?usp=shari
 [![name](link to image on GH)](link to your URL)
 
 [[[./linkedin_logo.png]]](http://drive.google.com/uc?export=view&id=12CVAA8yW2I2o7jSLaKJuxRIZ6gKue_Lc) 
+🟥🟧🟨🟩🟦🟪⬛️⬜️🟫
+
 
 -->
 
-Created by: 
+Contact: 
 
 ⚫️ [LinkedIn](https://www.linkedin.com/in/bogdan-tudorache/)
 
-⚪️ tudorache.a.bogdan@gmail.com
+⚪️ [Github](https://github.com/BogdanAlinTudorache)
 
-🔺🔻
+🔺🔻 tudorache.a.bogdan@gmail.com
 
-🟥🟧🟨🟩🟦🟪⬛️⬜️🟫
 
 
 
