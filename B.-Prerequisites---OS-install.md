@@ -255,4 +255,4 @@ Now that we have ssh enabled we will plug in an Ethernet cable in our laptop/pc 
 
 OR
 
-    $ssh pi@ubuntu
+    $ ssh pi@ubuntu
