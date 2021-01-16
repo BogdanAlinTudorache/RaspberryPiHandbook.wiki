@@ -4,17 +4,17 @@ I'm not going to bore you with all the tedious details but please remember that 
 
 a.  Update your Linux distribution package index if you’ve not done so recently:
 
-    `$ sudo apt update`
+    $ sudo apt update
 
 b. Install the mysql-server package:
 
-    `$ sudo apt install mysql-server`
+    $ sudo apt install mysql-server
 
 ## B. Configure MySQL
 
 * First command must be ran with _sudo_ and it will take us through a series of prompts, this is the express and basic configuration
 
-    `$ sudo mysql_secure_installation`
+    $ sudo mysql_secure_installation
 
 * Would you like to setup VALIDATE PASSWORD component?
 > Press y|Y for Yes, any other key for No: **Y**
@@ -28,9 +28,9 @@ b. Install the mysql-server package:
 
 > Please set the password for root here.
 
->New password: 
+> New password: 
 
->Re-enter new password: 
+> Re-enter new password: 
 
 
 *you will not see any characters when typing so be very careful!
@@ -45,23 +45,25 @@ The root can be used to manage the database but it is advised not to, that is wh
 
 * Connect to the database:
 
-    `$ sudo mysql`
+    $ sudo mysql
 
-    `mysql> CREATE USER 'username'@'localhost'  IDENTIFIED WITH mysql_native_password BY 'password';`
+    mysql> CREATE USER 'username'@'localhost'  IDENTIFIED WITH mysql_native_password BY 'password';
 
 We will use `mysql_native_password` because there is a well known problem with PHP and `caching_sha2_password` authentication plugin.
 
 * Granting privileges
 
-    `mysql> GRANT CREATE, ALTER, DROP, INSERT, UPDATE, DELETE, SELECT on *.* TO 'username'@'localhost' WITH GRANT OPTION;`
+    mysql> GRANT CREATE, ALTER, DROP, INSERT, UPDATE, DELETE, SELECT on *.* TO 'username'@'localhost' WITH GRANT OPTION;
 
 **!!** Do not grant `ALL PRIVILEGES` as it will make `username` as powerful as the root user, and we definitely do not want that.
 
 * Last but not least:
 
-`mysql> FLUSH PRIVILEGES;`
+    mysql> FLUSH PRIVILEGES;
 
-To exit: `mysql> exit`
+To exit: 
+
+    mysql> exit
 
 ## D. Connecting with our dummy account
 
@@ -69,7 +71,7 @@ To exit: `mysql> exit`
 
 -p stands for password <- after we run the below command it will be prompt you for the password
 
-`$ mysql -u username -p`
+    $ mysql -u username -p
 ***
 
                                                 **Congrats, you're done!**
