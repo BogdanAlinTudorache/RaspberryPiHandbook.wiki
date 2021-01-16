@@ -66,6 +66,8 @@ Type in your user and password _et voila_.
 
 
 Sign in:
+Username + Passworm -> **Go**
+
 ![phpmyadmin_signin](http://drive.google.com/uc?export=view&id=1MoEWkCidLFPutFJDPSzUrafqsNqak3jt)
 
 
