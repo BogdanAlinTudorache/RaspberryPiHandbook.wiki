@@ -58,7 +58,9 @@
 
     a. Internet
 
-    b. Drive
+    b. Storage Drive
+
+    c. CPU
 
 
 
