@@ -17,7 +17,7 @@ Created by:
 
 ⚫️ [LinkedIn](https://www.linkedin.com/in/bogdan-tudorache/)
 
-⚪️ [tudorache.a.bogdan@gmail.com]
+⚪️ tudorache.a.bogdan@gmail.com
 
 🔺🔻
 
