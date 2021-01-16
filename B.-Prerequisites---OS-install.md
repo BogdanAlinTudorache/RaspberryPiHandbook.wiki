@@ -62,7 +62,7 @@ Navigate to the [Ubuntu Download](https://ubuntu.com/download/raspberry-pi) for 
 
 We have a Raspberry Pi Model B that has a processor on 64-bit, so naturally we will download that type of .iso, the Ubuntu Server 20.04.1 LTS.
 
-<img src="http://drive.google.com/uc?export=view&id=18ACLDNJA-ZWPzYI8Yfz1eA35mDkPaxnG" width="900" height="350" alt="DownloadUbuntuDrive">
+![DownloadUbuntuDrive](http://drive.google.com/uc?export=view&id=18ACLDNJA-ZWPzYI8Yfz1eA35mDkPaxnG) 
 
 Naturally we can also close to download the Ubuntu Desktop 20.10 and install it. But that is not what we're trying to achieve and in order to smoothen our desktop experience we will use another program (Desktopify), about which I'll talk about later.
 
@@ -70,7 +70,8 @@ Naturally we can also close to download the Ubuntu Desktop 20.10 and install it.
 
 Navigate to the [Balena Etcher](https://www.balena.io/etcher/) site and choose your installer depending once again on your operating system
 
-<img src="http://drive.google.com/uc?export=view&id=1qHEeFciz9lV82sdmij_6g700I1JXDqJV" width="280" height="220" alt="RaspberryImagerDrive">
+
+![RaspberryImagerDrive](http://drive.google.com/uc?export=view&id=1qHEeFciz9lV82sdmij_6g700I1JXDqJV)
 
 3. Flash the .ios 
 
@@ -82,8 +83,7 @@ Navigate to the [Balena Etcher](https://www.balena.io/etcher/) site and choose y
 
     d. Flash
 
-<img src="http://drive.google.com/uc?export=view&id=1-Gz_wE8OqvVuM_yhWpmdwBKEJfG__F09" width="1000" height="400" alt="RaspberryImagerDrive">
-
+![balena](http://drive.google.com/uc?export=view&id=1-Gz_wE8OqvVuM_yhWpmdwBKEJfG__F09)
 
 ***
 
@@ -242,13 +242,18 @@ network={
 }
 ```
 
-<img src="http://drive.google.com/uc?export=view&id=1IW-uzmDoOC6U3EZLOiKLAK2uqhjGheSy" width="500" height="300" alt="Headless_wifi">
-
-
+![Headless_wifi](http://drive.google.com/uc?export=view&id=1IW-uzmDoOC6U3EZLOiKLAK2uqhjGheSy)
 
 ## D.3. Connecting to board
 
 _Easy peasy, nice and easy!_
 
-Now that we have ssh enabled we can either:
-* plug in an Ethernet cable in our laptop/pc and in Raspberry's RJ45 network drive adapter then ssh pi@ubuntu or ssh pi@ubuntu
+Now that we have ssh enabled we will plug in an Ethernet cable in our laptop/pc and in Raspberry's RJ45 network drive adapter then: 
+
+````
+    $ ssh pi@ubuntu
+
+OR
+
+    $ssh pi@ubuntu
+```
