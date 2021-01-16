@@ -61,7 +61,23 @@ Test results:
 ![test_results](http://drive.google.com/uc?export=view&id=1zyjGVOofdxDTazSONnL9SjW1E-0PNMo8)
 
 
+# C. CPU
 
+This can be done in two ways, either by benchmark or by stress test.
+
+We will be using 7-Zip which is a file compression tool that can do extreme levels of compression on files and store them in a reduced size 7z archive format. 7-Zip comes with a built-in option to run LZMA compression benchmarks for measuring CPU performance.
+
+Installing 7-Zip:
+
+> $ sudo apt install p7zip-full
+
+To run a single thread benchmark test:
+
+> $ 7z b -mmt1
+
+Results: 
+
+![single_thread_cpu_benchmark](http://drive.google.com/uc?export=view&id=16ssb5shBftzoei-_Gv76-c6l25R-FV_u)
 
 
 
