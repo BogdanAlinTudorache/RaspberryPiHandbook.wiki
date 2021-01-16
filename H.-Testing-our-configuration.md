@@ -24,11 +24,11 @@ Share the results! 🥇
 
 ![share_results](http://drive.google.com/uc?export=view&id=1oVr0fJW0fA8jG1skDgwYLHTUiKtwTYHa) 
 
-# B. Hard drive
+# B. Storage Drive
 
 Or in our case micro SD card, but it can also be SSD, HDD, flash, the commands are the same.
 
-## B.1.CLI
+## B.1. CLI
 
 We will run the following command lines either via terminal or via ssh.
 
@@ -47,7 +47,7 @@ results:
 <!-- ![latency](http://drive.google.com/uc?export=view&id=xxx)  -->
 
 
-## B.2. Storage Drive
+## B.2. Disks
 We can also use the built in utility that Ubuntu offers. Search for _Disks_ ,  choose your drive (in our case SD card reader), click on the _Settings_ icon, then _Benchmark Partition..._.
 
 Benchmark:
