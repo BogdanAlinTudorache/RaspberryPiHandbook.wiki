@@ -64,7 +64,15 @@ Now we form our link->  https://192.168.x.x/phpmyadmin then paste this into brow
 
 Type in your user and password _et voila_.
 
-[ INSERT PRINTSCREEN LATER] 
 
-## C. Securing phpMyAdmin instance _(to be tested)_
+Sign in:
+![phpmyadmin_signin](http://drive.google.com/uc?export=view&id=1MoEWkCidLFPutFJDPSzUrafqsNqak3jt)
+
+
+Signed in:
+![phpmyadmin_signin](http://drive.google.com/uc?export=view&id=1ktXm49Y7fquT5rUR51SqlZbH-KhptRgh)
+
+
+
+## C. Securing phpMyAdmin instance _(WIP)_
 
