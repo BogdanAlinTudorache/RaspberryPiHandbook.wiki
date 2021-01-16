@@ -80,5 +80,11 @@ Results:
 ![single_thread_cpu_benchmark](http://drive.google.com/uc?export=view&id=16ssb5shBftzoei-_Gv76-c6l25R-FV_u)
 
 
+Multi-threaded benchmarking can be run by using the following command:
+
+> $ 7z b
+
+![multi_thread_cpu_benchmark](http://drive.google.com/uc?export=view&id=1cve6LRLehernSW4FEYheovc8JZTbajww)
+
 
 
