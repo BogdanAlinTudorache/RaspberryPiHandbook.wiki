@@ -44,7 +44,7 @@ Results:
 ***
  
 
-# How to adjust swappiness value
+# B.How to adjust swappiness value
 
 Swappiness is a Linux kernel property that defines how often the system will use the swap space. Swappiness can have a value between 0 and 100.
 
@@ -68,5 +68,18 @@ The **default** swappiness value is **60**.
 4. Reboot for changes to take into effect
 
     `$ sudo reboot`
+
+# C. How to remove Swap file
+
+1. First we have to deactivate the swap by typing:
+
+    `$ sudo swapoff -v /swapfile`
+
+2. Remove the swap entry `/swapfile swap swap defaults 0 0` from the `/etc/fstab` file.
+
+3. Last but not least, delete the actual swap file with the **rm** command:
+
+    `$ sudo rm -rf /swapfile`
+
 
 
