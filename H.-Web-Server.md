@@ -37,7 +37,8 @@ Now take that ip (192.168.x.x) , in my case 192.168.1.31 and paste it in any bro
 
 Sure it does, we're smart like that 🚀🔥.
 
-[Apache_proof](https://drive.google.com/file/d/19OWzRH4eMxjvYXiDXRT3I1bjvpHR6t-a)
+[Apache_proof](http://drive.google.com/uc?export=view&id=19OWzRH4eMxjvYXiDXRT3I1bjvpHR6t-a)
+
 
 
 
