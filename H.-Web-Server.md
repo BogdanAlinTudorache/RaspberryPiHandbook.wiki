@@ -25,11 +25,11 @@ Luckily, we already did this [here](https://github.com/BogdanAlinTudorache/Raspb
 
 ### Proof:
 
-Open a terminal and type: 
+1. Open a terminal and type: 
 
     `$ hostname -i`
 
-Now take that ip (192.168.x.x) , in my case 192.168.1.31 and paste it in any browser. 
+2. Now take that ip (192.168.x.x) , in my case 192.168.1.31 and paste it in any browser. 
 
 * What do you see?
 
@@ -37,9 +37,34 @@ Now take that ip (192.168.x.x) , in my case 192.168.1.31 and paste it in any bro
 
 Sure it does, we're smart like that 🚀🔥.
 
-[Apache_proof](http://drive.google.com/uc?export=view&id=19OWzRH4eMxjvYXiDXRT3I1bjvpHR6t-a)
+![Apache_proof](http://drive.google.com/uc?export=view&id=19OWzRH4eMxjvYXiDXRT3I1bjvpHR6t-a)
 
 
 
 
-## B. 
+## B. Configuration
+
+I'm going to be using the sambullet pointsts from above we this is more of a continuation, not a separate chapter.
+
+3. We must set up permissions to be able to make changes within the /var/www/html without using root.
+
+     a. First, we must add our user: _ubuntu_ to the **www-data** group. Ubuntu should be _default_, but if you you don't know your user or you changed it in the meantime just type in the terminal `$ whoami`.
+
+     b. Second, we must give ownership to all the files from the folders in _/var/www/html_ directory to the **www-data** group.
+
+    > ubuntu: ubuntu/ :sudo usermod -a -G www-data ubuntu
+ 
+    > ubuntu: ubuntu/ :sudo chown -R -f www-data:www-data /var/www/html
+
+4. Close your terminal and reopen for the changes to take effect.
+
+
+## C. Testing
+
+5. You can now make changes to the default web page by using `nano` or `vim`.
+
+     `vim /var/www/html/index.html'
+
+Result:
+
+
