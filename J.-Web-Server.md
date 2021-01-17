@@ -65,6 +65,23 @@ I'm going to be using the sambullet pointsts from above we this is more of a con
 
      > vim /var/www/html/index.html
 
-Result:
+Result 🎖:
+
+
+![Welcome_Apache](http://drive.google.com/uc?export=view&id=1dSM8tbs2K5RzhhyA05lfYCbTL79TaI8s)
+
+***
+
+                                                **Congrats, you're done!**
+
+***
+
+## **Conclusion**
+
+We have learned about the LAMP stack and finished implementing it.
+
+We have learned how to create a give permissions to modify the index.html in order to create our own webpage. 
+
+If you hit a problem or have feedback (which is highly welcomed) please feel free to get in touch, more details in the footer.
 
 
