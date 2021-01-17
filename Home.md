@@ -69,3 +69,9 @@
     c. Remove Swap file
 
 **[J. Web Server](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/J.-Web-Server)**
+
+    a. Installing Apache
+
+    b. Configuration
+
+    C. Testing
