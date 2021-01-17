@@ -2,7 +2,7 @@ Swap is a space on a disk that is used when the amount of physical RAM memory is
 
 Swap space can take the form of either a dedicated swap partition or a swap file. In most cases, when running Linux on a virtual machine, a swap partition is not present, so the only option is to create a swap file.
 
-# A.How to add a Swap file
+# A.Add a Swap file
 
 1. Create a file that will be used for swap:
 
@@ -44,7 +44,7 @@ Results:
 ***
  
 
-# B.How to adjust swappiness value
+# B.Adjust swappiness value
 
 Swappiness is a Linux kernel property that defines how often the system will use the swap space. Swappiness can have a value between 0 and 100.
 
@@ -69,7 +69,7 @@ The **default** swappiness value is **60**.
 
     `$ sudo reboot`
 
-# C. How to remove Swap file
+# C. Remove Swap file
 
 1. First we have to deactivate the swap by typing:
 
