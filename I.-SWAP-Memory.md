@@ -82,4 +82,8 @@ The **default** swappiness value is **60**.
     `$ sudo rm -rf /swapfile`
 
 
+## **Conclusion**
+We have learned how to create a swap file and activate and configure swap space on your Linux system.
+
+If you hit a problem or have feedback (which is highly welcomed) please feel free to get in touch, more details in the footer.
 
