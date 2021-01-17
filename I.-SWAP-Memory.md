@@ -28,7 +28,7 @@ Swap space can take the form of either a dedicated swap partition or a swap file
 
 5. Check that the swap is active after logging in
 
-    $ sudo free -h 
+    `$ sudo free -h`
 
 Results:
 
@@ -52,20 +52,20 @@ A _low_ value will make the kernel to try to avoid swapping whenever possible, w
 
 The **default** swappiness value is **60**. 
 
-You can check the current swappiness value by typing the following command:
+1. You can check the current swappiness value by typing the following command:
 
     `$ cat /proc/sys/vm/swappiness`
 
-While for Linux systems that is acceptable, if we want to turn our raspberry pi into a _Web Server_ we need to set a lower value.
+2. While for Linux systems that is acceptable, if we want to turn our raspberry pi into a _Web Server_ we need to set a lower value.
 
     `$ sysctl vm.swappiness=10`
 
-To make this parameter persistent across reboots append the following line to the end of the _/etc/sysctl.conf_ file : vm.swappiness=10
+3. To make this parameter persistent across reboots append the following line to the end of the _/etc/sysctl.conf_ file : vm.swappiness=10
 
 
 ![Swapiness](http://drive.google.com/uc?export=view&id=1f-79V8YT-7wXliMxEwJluBZWBKw27uqw) 
 
-Reboot for changes to take into effect
+4. Reboot for changes to take into effect
 
     `$ sudo reboot`
 
