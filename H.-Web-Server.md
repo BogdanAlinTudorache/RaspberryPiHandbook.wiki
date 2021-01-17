@@ -63,7 +63,7 @@ I'm going to be using the sambullet pointsts from above we this is more of a con
 
 5. You can now make changes to the default web page by using `nano` or `vim`.
 
-     vim /var/www/html/index.html
+     > vim /var/www/html/index.html
 
 Result:
 
