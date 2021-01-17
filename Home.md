@@ -62,6 +62,9 @@
 
     c. CPU
 
+**[I. Swap Memory](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/I.-SWAP-Memory)**
 
-
+    a. Add Swap file
+    b. Adjust swapiness value
+    c. Remove Swap file
 
