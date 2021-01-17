@@ -80,7 +80,7 @@ Result 🎖:
 
 We have learned about the LAMP stack and finished implementing it.
 
-We have learned how to create a give permissions to modify the index.html in order to create our own webpage. 
+We have also learned how to give permissions to modify the index.html in order to create our own webpage. 
 
 If you hit a problem or have feedback (which is highly welcomed) please feel free to get in touch, more details in the footer.
 
