@@ -75,3 +75,9 @@
     b. Configuration
 
     C. Testing
+
+**[L. Public Web Server](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/L.-Public-Web-Server)**
+
+    a. Port forwarding
+
+    b. Public domain
