@@ -50,4 +50,21 @@ My settings:
 ![port_forwarding](http://drive.google.com/uc?export=view&id=1lEbG5GBSTVOsbk_IGLjIn4GrPWeVKHFd)  
 
 
+# B. Public Domain
+
+For this we will be using noip.com which is a pretty simple and basic site to use.
+
+Again, please know that they only offer 30 days of free Dynamic DNS.
+
+What this does is link your public ip address from your router to the site link we'll be creating.
+
+* Choose your site name : mine will be bogdantudorache
+
+* Choose your extension, from the free ones
+
+* Sign up with your email address
+
+
+![noip_sign_up](http://drive.google.com/uc?export=view&id=1zydVcEk7CiCQZnENr6-5ULf8XYHNUCTw) 
+
 
