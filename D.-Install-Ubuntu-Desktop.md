@@ -97,3 +97,16 @@ Ta-DAA!!
 
 🤓
 [Desktopify Project](https://github.com/wimpysworld/desktopify)
+
+***
+
+                                                **Congrats, you're done!**
+
+***
+
+## **Conclusion**
+
+We have learned how to install Ubuntu Desktop by upgrading from Ubuntu Server, both are Linux based OS.
+
+If you hit a problem or have feedback (which is highly welcomed) please feel free to get in touch, more details in the footer.
+
