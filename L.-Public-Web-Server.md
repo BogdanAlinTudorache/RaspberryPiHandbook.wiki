@@ -76,3 +76,27 @@ Mine is working as expected!🧨
 ![bogdan_tudorache_live](http://drive.google.com/uc?export=view&id=1gZaFk2Rk_0DWi5YnCM6b7dwigEA98UI9)  
 
 You can also check your online account and create up to 3 different addresses.
+
+![bogdan_tudorache_live](http://drive.google.com/uc?export=view&id=1T6oSsaVTPj4c2uAw385HZW4hXb7p6Nxp)  
+
+
+This is a simple way to test out your front-end and back-end coding skills and see an instant result but long term i highly recommend that you buy your own domain, buy a security certificate and strengthen your router security settings - all 3 are mandatory!!
+
+For now, feel free to play around and have fun coding!
+
+***
+
+                                                **Congrats, you're done!**
+
+***
+
+## **Conclusion**
+
+We have learned about the LAMP stack and finished implementing it.
+
+We have also learned how to give permissions to modify the index.html in order to create our own webpage. 
+
+If you hit a problem or have feedback (which is highly welcomed) please feel free to get in touch, more details in the footer.
+
+
+
