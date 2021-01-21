@@ -30,7 +30,7 @@ To log into our router we type in any browser the default ip address, then our c
 3 horizontal lines on the right -> Network Settings -> NAT -> Add New Rule
 
 Usually you are asked to add:
-
+```
 Service Name : here you can put anything as it has no importance
 
 WAN Interface: i set it as VD_Internet
@@ -44,7 +44,7 @@ Translation Start Port: default is 80, so i used that
 Translation End Port: default is 80, so i used that
 
 Protocol: make sure this is **TCP**
-
+```
 My settings:
 
 ![port_forwarding](http://drive.google.com/uc?export=view&id=1lEbG5GBSTVOsbk_IGLjIn4GrPWeVKHFd)  
