@@ -78,3 +78,13 @@ To exit:
 
 
 ***
+
+
+## **Conclusion**
+
+We have learned about the MySQL and finished implementing it.
+
+We have also learned how to create users, give permissions and connecting to our database by CLI.
+
+If you hit a problem or have feedback (which is highly welcomed) please feel free to get in touch, more details in the footer.
+
