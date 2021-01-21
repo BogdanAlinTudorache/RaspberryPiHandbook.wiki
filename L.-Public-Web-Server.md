@@ -17,3 +17,37 @@ Before we move any further a word of caution:
 4. the ip address we're given by our ISP might change as usually the allocation is dynamic
 
 I highly recommend that you check out this [youtube](https://www.youtube.com/watch?v=vzojwG7OB7c) video, it's a step by step explanation on how to set up domains.google.com and basic explanations on all the commands we're running )
+
+
+# A. Port forwarding
+
+This will be done in your router, I am using a Zyxel and on the back of it i have my credentials(default username and password) and ip address.
+
+Usually the ip address is: 192.168.1.1 or 192.168.1.0.
+
+To log into our router we type in any browser the default ip address, then our credentials (if it's the first time it will ask you to change the password but you can **SKIP** that).
+
+3 horizontal lines on the right -> Network Settings -> NAT -> Add New Rule
+
+Usually you are asked to add:
+
+Service Name : here you can put anything as it has no importance
+
+WAN Interface: i set it as VD_Internet
+
+Start port: default is 80, so i used that
+
+End port: default is 80, so i used that
+
+Translation Start Port: default is 80, so i used that
+
+Translation End Port: default is 80, so i used that
+
+Protocol: make sure this is **TCP**
+
+My settings:
+
+![port_forwarding](http://drive.google.com/uc?export=view&id=1lEbG5GBSTVOsbk_IGLjIn4GrPWeVKHFd)  
+
+
+
