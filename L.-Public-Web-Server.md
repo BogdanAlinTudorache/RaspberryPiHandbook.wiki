@@ -67,3 +67,12 @@ What this does is link your public ip address from your router to the site link 
 
 ![noip_sign_up](http://drive.google.com/uc?export=view&id=1zydVcEk7CiCQZnENr6-5ULf8XYHNUCTw) 
 
+
+
+Once that is done wait a couple of minutes for the change to take effect and check your site. 
+
+Mine is working as expected!🧨
+
+![bogdan_tudorache_live](http://drive.google.com/uc?export=view&id=1gZaFk2Rk_0DWi5YnCM6b7dwigEA98UI9)  
+
+You can also check your online account and create up to 3 different addresses.
