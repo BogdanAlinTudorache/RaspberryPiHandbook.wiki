@@ -67,4 +67,3 @@ What this does is link your public ip address from your router to the site link 
 
 ![noip_sign_up](http://drive.google.com/uc?export=view&id=1zydVcEk7CiCQZnENr6-5ULf8XYHNUCTw) 
 
-
