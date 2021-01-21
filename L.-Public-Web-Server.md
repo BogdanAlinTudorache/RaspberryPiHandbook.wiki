@@ -92,9 +92,9 @@ For now, feel free to play around and have fun coding!
 
 ## **Conclusion**
 
-We have learned about the LAMP stack and finished implementing it.
+We have learned about the making our web server public by ip forwarding and owning a domain.
 
-We have also learned how to give permissions to modify the index.html in order to create our own webpage. 
+We have to also keep in mind about the cyber security and see this as a learning exercise more than a practical implementation that will be accessed by a high number of people.
 
 If you hit a problem or have feedback (which is highly welcomed) please feel free to get in touch, more details in the footer.
 
