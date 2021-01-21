@@ -78,3 +78,18 @@ Signed in:
 
 ## C. Securing phpMyAdmin instance _(WIP)_
 
+
+***
+
+                                                **Congrats, you're done!**
+
+***
+
+## **Conclusion**
+
+We have learned about phpMyAdmin and finished implementing it.
+
+We have also learned how to configure it  and access it.
+
+If you hit a problem or have feedback (which is highly welcomed) please feel free to get in touch, more details in the footer.
+
