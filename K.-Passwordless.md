@@ -29,7 +29,7 @@ Then:
 
 * [Enter key]
 
-   $ Your public key has been saved in /home/ubuntu/.ssh/id_rsa.pub.
+    $Your public key has been saved in /home/ubuntu/.ssh/id_rsa.pub.
 
 
 ## B. Copy
