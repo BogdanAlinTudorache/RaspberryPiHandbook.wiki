@@ -76,6 +76,14 @@
 
     C. Testing
 
+**[K. Passwordless](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/K.-Passwordless)**
+
+    a. Generate
+
+    b. Copy
+
+    c. Remove
+
 **[L. Public Web Server](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/L.-Public-Web-Server)**
 
     a. Port forwarding
