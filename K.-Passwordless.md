@@ -3,12 +3,11 @@ This chapter will be a short one, but highly important because it saves us a lot
 * But is it secure?
 * Yes, it's a [RSA](https://en.wikipedia.org/wiki/RSA_(cryptosystem)) encryption.
 
-
-* How are you going to do this?
+* How are we going to do this?
 
 * Simple, we will generate an public key, that our raspberry will know and will use to authenticate our connection. The authentication key must be appended to remove hosts `~/.ssh/authorized_key` file.
 
-We have to keep in mind that we will `ssh` from local-host (in this case my Macbook) to remote-host (Raspberry Pi 4).
+We have to keep in mind that we will `ssh` from `local-host` (in this case my Macbook) to `remote-host` (Raspberry Pi 4).
 
 ## A. Generate 
 
@@ -17,7 +16,7 @@ The .ssh file is located in your user directory : `/home/username/.ssh`.
 
 ![ssh_folder](http://drive.google.com/uc?export=view&id=1g8bMx0Z420MHlejUDtqdHy4HF1sXxMt5)
 
-If you don't have it, we must a public key on local-host.
+If you don't have it, we must create a public key on our `local-host`.
 
     $ ssh-keygen -t rsa -b 4096
 
@@ -45,6 +44,12 @@ Proof: 💪🏼
 
 ![ssh_copy](http://drive.google.com/uc?export=view&id=1Z2mXt64mUWUJvseICjMc7WUR8rjLIBik)
 
+***
+
+                                                **Congrats, you're done!**
+
+***
+
 ## C. Remove
 
 In order to remove an authorization key you can use any text editor and simply edit the authorized_keys file from .ssh directory.
@@ -56,11 +61,6 @@ In my example, I used `vi`* authorized_keys -> _i_ to edit -> delete text of pre
 ![ssh_remove](http://drive.google.com/uc?export=view&id=1j2LaHMU3yEJQcVa3sLKng8Ee--xvdr0a)
 
 
-***
-
-                                                **Congrats, you're done!**
-
-***
 
 ## **Conclusion**
 
