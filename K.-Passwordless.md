@@ -52,6 +52,8 @@ Proof: 💪🏼
 
 ## C. Remove
 
+This must be done on our `remote-host`.
+
 In order to remove an authorization key you can use any text editor and simply edit the authorized_keys file from .ssh directory.
 
 In my example, I used `vi`* authorized_keys -> _i_ to edit -> delete text of previous installed key -> ESC -> :wq to save and exit.
