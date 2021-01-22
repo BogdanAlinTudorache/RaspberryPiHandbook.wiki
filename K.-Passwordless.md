@@ -49,7 +49,9 @@ Proof: 💪🏼
 
 In order to remove an authorization key you can use any text editor and simply edit the authorized_keys file from .ssh directory.
 
-In my example, I used vi authorized_keys -> _i_ to edit -> remove previous installed key -> ESC -> :wq to save and exit.
+In my example, I used `vi`* authorized_keys -> _i_ to edit -> delete text of previous installed key -> ESC -> :wq to save and exit.
+
+*If you don't know how to use the text editor, check out this [site](https://staff.washington.edu/rells/R110/).
 
 ![ssh_remove](http://drive.google.com/uc?export=view&id=1j2LaHMU3yEJQcVa3sLKng8Ee--xvdr0a)
 
