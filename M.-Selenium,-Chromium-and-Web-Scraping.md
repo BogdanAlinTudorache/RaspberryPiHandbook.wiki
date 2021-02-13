@@ -19,7 +19,7 @@ I've went through hundreds of web pages, all saying you should install _venv_, g
 
 > chromedriver: /usr/bin/chromedriver
 
-and now we run the script : selenium_headless_test.py 
+and now we run the script : [selenium_headless_test.py](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/blob/main/selenium_headless_test.py)
 
 Results: 
 
