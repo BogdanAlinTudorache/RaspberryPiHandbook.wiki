@@ -90,7 +90,7 @@
 
     b. Public Domain
 
-**[M. Selenium, Chromium and Web Scraping ](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/M.-Selenium,-Chromium-and-Web-Scraping)
+**[M. Selenium, Chromium and Web Scraping ](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/M.-Selenium,-Chromium-and-Web-Scraping)**
 
     a. Selenium
 
