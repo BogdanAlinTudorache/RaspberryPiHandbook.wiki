@@ -25,3 +25,20 @@ Results:
 
 ![selenium_headless_test](http://drive.google.com/uc?export=view&id=1N5qUn7gQdCY-KsPo6kQ-X6OiwvzplSk_)  
 
+
+***
+
+                                                **Congrats, you're done!**
+
+***
+
+## **Conclusion**
+
+We have learned how to install Selenium - a portable framework for testing web applications & a powerful automation tool and most of all the 
+Cromium web driver 🚀
+We're created our first web scraping script that without opening Chromium is able to extract the title of any given page, and it's especially helpful in scraping those pesky javascript pages.
+
+If you hit a problem or have feedback (which is highly welcomed) please feel free to get in touch, more details in the footer.
+
+
+
