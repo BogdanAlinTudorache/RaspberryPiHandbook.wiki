@@ -31,7 +31,7 @@ This is as simple as logging in, no really, i'm not kidding, we have to log into
     
     5. See email address (_it works!_)
 
-    6. Configuration (_click on your email_)
+    6. Configuration (click on your email)
 
 ![online_account_settings](http://drive.google.com/uc?export=view&id=1R2Z5mmSYrKVJQax2IHwcGleDmU2SBP0y)
 
@@ -45,21 +45,36 @@ Check out the [project](https://pypi.org/project/PyDrive/).
 
 ## D. Configure and schedule Backup Tool
 
-    1. Search for _Backups_
+    1. Search for "Backups"
 ![backups](http://drive.google.com/uc?export=view&id=1_UH31W49JvNb9nbxAt89r5QHNLtLN9pW)
 
-    2. From the Menu go to _Folders to save_
+    2. From the Menu go to "Folders to save"
 
       _Home_ is default, but if you want different, please feel free to do so by removing (-) and adding (+)
 
 ![backup_folders_to_save](http://drive.google.com/uc?export=view&id=1IrIxckaOy_AspknQSfDKool_HsOCNnF2)
 
-    3. Storage. _Choose Google Drive_
+    3. Storage. Choose "Google Drive".
 
 ![backup_storage_location](http://drive.google.com/uc?export=view&id=1jQG5YUkHdx7s2yURhiiJzcp0833-vnQC)
 
 
-    4. Scheduling. I chose _Day_ and _At least a year_
+    4. Scheduling. I chose "Day" and "At least a year".
 
 ![backup_scheduling](http://drive.google.com/uc?export=view&id=1H6TmxUxAzqyAreohkn7NHgx70r-SdbLQ)
+
+
+***
+
+                                                **Congrats, you're done!**
+
+***
+
+## **Conclusion**
+
+We have learned why backing up is important.
+
+We have also learned how to backup our Raspberry Pi to Google Drive in daily automatic jobs.
+
+If you hit a problem or have feedback (which is highly welcomed) please feel free to get in touch, more details in the footer.
 
