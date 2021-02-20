@@ -12,7 +12,7 @@ The second answer: it's the safe thing to do, everybody backs-up because nobody 
 
 When restoring you also have the option to choose: Amazon S3, Google Cloud Storage, OpenStack Swift, Rackspace Cloud Files, Network Server or even a Local Folder. So, there are many options to chose from, but I'm going to talk only about one.
 
-## B. Link your account to Google Drive
+## B. Link to your Google Drive account
 
 This is as simple as logging in, no really, i'm not kidding, we have to log into our Google account.
 
