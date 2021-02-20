@@ -96,7 +96,7 @@
 
     b. Chromium web driver
 
-**[N. Back up to Google Drive](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/N.-Back-up-to-Google-Drive)
+**[N. Back up to Google Drive](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/N.-Back-up-to-Google-Drive)**
 
     a. Necessity or mandatory?
 
