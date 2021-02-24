@@ -90,7 +90,7 @@
 
     b. Public Domain
 
-**[M. Selenium, Chromium and Web Scraping ](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/M.-Selenium,-Chromium-and-Web-Scraping)**
+**[M. Selenium, Chromium and Web Scraping  II ](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/M.-Selenium,-Chromium-and-Web-Scraping)**
 
     a. Selenium
 
@@ -107,3 +107,13 @@
     d. Configure and schedule Backup Tool
 
 **[O. CPU Temperature](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/O.-CPU-Temperature)**
+
+**[P. Web scraping I ](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/P.-Web-scraping-I)
+
+    a. What is web scraping?
+
+    b. Requests
+
+    c. Beautifulsoup4
+
+    d. Web crawler code breakdown
