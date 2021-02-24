@@ -108,7 +108,7 @@
 
 **[O. CPU Temperature](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/O.-CPU-Temperature)**
 
-**[P. Web scraping I ](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/P.-Web-scraping-I)
+**[P. Web scraping I ](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/P.-Web-scraping-I)**
 
     a. What is web scraping?
 
