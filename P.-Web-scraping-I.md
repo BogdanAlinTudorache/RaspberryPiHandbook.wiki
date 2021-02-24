@@ -32,7 +32,7 @@ _Installing:_
 
 Now that we have all prerequisites we can get down to business. 
 
-## C. Code breakdown
+## C. Web crawler code breakdown
 
 ```
 # importing both requests and bs4
