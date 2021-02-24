@@ -25,12 +25,14 @@ To use the script:
 
 2. Give it execute permissions 
 
-```$ chmod 755 temperature.sh
+```
+$ chmod 755 temperature.sh
 ```
 
 3. To run it
 
-```$ ./temperature.sh
+```
+$ ./temperature.sh
 ```
 
 4. It will run forever so you need to "Control + C" to exit
