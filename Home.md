@@ -105,3 +105,5 @@
     c. PyDrive
 
     d. Configure and schedule Backup Tool
+
+**[O. CPU Temperature](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/O.-CPU-Temperature) **
