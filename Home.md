@@ -117,3 +117,5 @@
     c. Beautifulsoup4
 
     d. Web crawler code breakdown
+
+**[Q. Log analysis and cybersecurity threats](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Q.-Log-analysis-and-cybersecurity-threats)
