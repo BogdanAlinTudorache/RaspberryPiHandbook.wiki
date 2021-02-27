@@ -120,4 +120,12 @@
 
 **[Q. Log analysis and cybersecurity threats - WIP](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Q.-Log-analysis-and-cybersecurity-threats)**
 
-    a. Log analysis
+    a. Cybersecurity threats
+
+    b. Log analysis
+
+    c. Aftermath 
+
+    d. Linux antivirus 
+
+**[R. Cybersecurity best practices and enforcing them - TBC]
