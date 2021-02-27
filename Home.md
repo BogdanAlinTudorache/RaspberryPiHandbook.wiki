@@ -118,4 +118,6 @@
 
     d. Web crawler code breakdown
 
-**[Q. Log analysis and cybersecurity threats](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Q.-Log-analysis-and-cybersecurity-threats)
+**[Q. Log analysis and cybersecurity threats - WIP](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Q.-Log-analysis-and-cybersecurity-threats)**
+
+    a. Log analysis
