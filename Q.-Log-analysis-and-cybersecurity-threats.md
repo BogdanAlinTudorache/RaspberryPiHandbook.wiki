@@ -16,3 +16,115 @@ This brings us to the first subchapter:
 
 ## A. Log analysis 
 
+Getting the logs is the easy part because I know my version of Apache, sp they are usually stored in _/var/log/apache2_ but that might differ and they might be placed in _/var/log/httpd/_ so your best change is to run:
+
+```
+$ locate access.log
+```
+
+So if we run a list in the log directory we can see the: **access.log** file and it's **archives** (access.log.x.gz) + **error.log**(which is self explanatory on what it stores) + it's **archives**(error.log.x.gz). If you would like to know more about archives please read this [article](https://ostechnix.com/how-to-archive-files-and-directories-in-linux-part-1/#:~:text=Archiving%20is%20the%20process%20of,from%20one%20system%20to%20another.).
+ 
+Example:
+
+```
+ubuntu: CPU Temperature/ :ls -l /var/log/apache2
+total 236
+-rw-r----- 1 root adm     0 Feb 28 11:29 access.log
+-rw-r----- 1 root adm 11421 Feb 26 15:45 access.log.1
+-rw-r----- 1 root adm 13555 Feb 18 00:23 access.log.10.gz
+-rw-r----- 1 root adm 11900 Feb 17 00:50 access.log.11.gz
+-rw-r----- 1 root adm  1893 Feb 16 00:49 access.log.12.gz
+-rw-r----- 1 root adm   392 Feb 13 22:37 access.log.13.gz
+-rw-r----- 1 root adm   386 Feb 10 18:41 access.log.14.gz
+-rw-r----- 1 root adm  5825 Feb 25 23:25 access.log.2.gz
+-rw-r----- 1 root adm  2858 Feb 24 18:48 access.log.3.gz
+-rw-r----- 1 root adm  9975 Feb 23 23:59 access.log.4.gz
+-rw-r----- 1 root adm 23297 Feb 22 23:37 access.log.5.gz
+-rw-r----- 1 root adm 10716 Feb 21 23:50 access.log.6.gz
+-rw-r----- 1 root adm  8171 Feb 20 23:27 access.log.7.gz
+-rw-r----- 1 root adm 39455 Feb 20 00:53 access.log.8.gz
+-rw-r----- 1 root adm  6580 Feb 19 00:35 access.log.9.gz
+-rw-r----- 1 root adm   587 Mar  1 16:37 error.log
+-rw-r----- 1 root adm   704 Mar  1 10:10 error.log.1
+-rw-r----- 1 root adm   396 Feb 19 01:00 error.log.10.gz
+-rw-r----- 1 root adm   447 Feb 18 01:00 error.log.11.gz
+-rw-r----- 1 root adm   453 Feb 17 01:00 error.log.12.gz
+-rw-r----- 1 root adm   238 Feb 16 01:00 error.log.13.gz
+-rw-r----- 1 root adm   307 Feb 15 16:32 error.log.14.gz
+-rw-r----- 1 root adm   375 Feb 28 11:30 error.log.2.gz
+-rw-r----- 1 root adm   517 Feb 26 00:00 error.log.3.gz
+-rw-r----- 1 root adm   473 Feb 25 10:37 error.log.4.gz
+-rw-r----- 1 root adm   479 Feb 24 00:00 error.log.5.gz
+-rw-r----- 1 root adm  9576 Feb 23 00:00 error.log.6.gz
+-rw-r----- 1 root adm   474 Feb 22 00:00 error.log.7.gz
+-rw-r----- 1 root adm   547 Feb 21 00:00 error.log.8.gz
+-rw-r----- 1 root adm   734 Feb 20 01:00 error.log.9.gz
+-rw-r----- 1 root adm     0 Jan 16 13:20 other_vhosts_access.log
+```
+### Interpreting logs
+
+To open for reading a .log file we use _cat_. 
+
+Archive files cannot be opened for viewing with _cat_, they must be first unarchived but we are lazy and won't start _tar -xvf-ing_ all those log files then not to mention that we have to delete the newly created .log files as they are already present in the directory.
+
+To open for reading a .gz file we use _zcat_ which also un-archives for viewing but does not leave breadcrumbs.
+
+```
+ubuntu: Log Analyzer/ :cat /var/log/apache2/access.log.1 | grep 192. | grep -v php
+192.168.1.21 - - [26/Feb/2021:09:13:56 +0100] "GET / HTTP/1.1" 200 1289 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/88.0.4324.182 Safari/537.36"
+192.168.1.21 - - [26/Feb/2021:09:13:56 +0100] "GET /css/berry.css HTTP/1.1" 200 1051 "http://192.168.1.31/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/88.0.4324.182 Safari/537.36"
+192.168.1.21 - - [26/Feb/2021:09:14:47 +0100] "-" 408 0 "-" "-"
+192.168.1.21 - - [26/Feb/2021:10:32:25 +0100] "GET /developer_blog.html? HTTP/1.1" 200 3134 "http://192.168.1.31/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/88.0.4324.182 Safari/537.36"
+192.168.1.21 - - [26/Feb/2021:10:32:26 +0100] "GET /css/developer_blog.css HTTP/1.1" 200 1046 "http://192.168.1.31/developer_blog.html?" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/88.0.4324.182 Safari/537.36"
+192.168.1.21 - - [26/Feb/2021:10:32:26 +0100] "GET /image/linkedin-black-logo.png HTTP/1.1" 200 5072 "http://192.168.1.31/developer_blog.html?" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/88.0.4324.182 Safari/537.36"
+192.168.1.21 - - [26/Feb/2021:10:32:26 +0100] "GET /image/github-black.png HTTP/1.1" 200 7397 "http://192.168.1.31/developer_blog.html?" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/88.0.4324.182 Safari/537.36"
+192.168.1.21 - - [26/Feb/2021:10:32:26 +0100] "GET /BerryNews.png HTTP/1.1" 404 490 "http://192.168.1.31/developer_blog.html?" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/88.0.4324.182 Safari/537.36"
+192.168.1.21 - - [26/Feb/2021:10:32:27 +0100] "GET /romania-ro.html? HTTP/1.1" 200 27948 "http://192.168.1.31/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/88.0.4324.182 Safari/537.36"
+```
+
+I know logs will hit you like a wall of text and depending on their verposity they might also hit you like a ton of bricks but this is a simple example of a normal logging to the access file.
+
+
+```
+192.168.1.21 - - [26/Feb/2021:10:32:27 +0100] "GET /romania-ro.html? HTTP/1.1" 200 27948 "http://192.168.1.31/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/88.0.4324.182 Safari/537.36"
+```
+
+> 192.168.1.21  - is my internal ip
+
+> [26/Feb/2021:10:32:27 +0100] - the date in which the GET request was sent to my web server
+
+> "GET /romania-ro.html? HTTP/1.1"  -  GET command of _romania-ro.html_ page
+
+> 200 -  200 is the status, for more details check out  [HTTP Status Responses](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)
+
+> 27948 - 27948 is the pid - process id
+
+> "http://192.168.1.31/" - internal server which replied
+
+> "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/88.0.4324.182 Safari/537.36" - Header of browser
+
+
+This is all fine and dandy but what happens when you have a shittone of logs to go through? Some or requests are malicions but most are ok so I don't care about them: should we go through them line by line?
+
+Well the answer to that is simple, and as I mentioned many times, I am lazy so **NO** -> thus I created a script [log_analyzer.sh](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/blob/main/log_analyzer.sh) that will do that for me, worth mentioning is that I had to do a bit of manual processing before I figured out which is an ok GET and which is not.
+
+The main exploits and brute force attacks this script is searching for are listed below, but before I go into what I found I will write a short chapter on the types of malicious software and attacks we can stumble across, just as I have. 
+
+```
+php | phpmyadmin
+- 'GET /pma/scripts/setup.php HTTP/' -  https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/honeypot-alert-extensive-setupphp-scanning-detected/
+- xmlrpc.php - https://the-bilal-rizwan.medium.com/wordpress-xmlrpc-php-common-vulnerabilites-how-to-exploit-them-d8d3c8600b32
+- wlwmanifest.xml - https://community.cloudflare.com/t/is-there-a-way-to-prevent-wp-path-probing/204761/6
+
+systembc - Ransomware operators use SystemBC RAT as off-the-shelf Tor backdoor - https://news.sophos.com/en-us/2020/12/16/systembc/ 
+solr/admin/info/system?wt=json - https://forum.codeigniter.com/thread-75932.html
+boaform - https://www.theregister.com/2020/04/16/fiber_routers_under_fire/
+robots.txt - https://developers.google.com/search/reference/robots_txt
+'GET /manager/html/ HTTP/1.0' - https://serverfault.com/questions/384836/what-are-these-weird-access-requests
+'GET /config/getuser?index=0 HTTP/1.1' - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2020-25078
+'GET /_ignition/execute-solution HTTP/1.1'- https://www.rapid7.com/db/modules/exploit/multi/scada/inductive_ignition_rce/
+'GET /jenkins/login HTTP/1.0' - 
+'GET /setup.cgi?next_file=netgear.cfg' - https://www.exploit-db.com/exploits/43055
+```
+
+
