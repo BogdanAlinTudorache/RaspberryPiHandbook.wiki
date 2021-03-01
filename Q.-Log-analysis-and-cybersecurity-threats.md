@@ -110,21 +110,30 @@ Well the answer to that is simple, and as I mentioned many times, I am lazy so *
 
 The main exploits and brute force attacks this script is searching for are listed below, but before I go into what I found I will write a short chapter on the types of malicious software and attacks we can stumble across, just as I have. 
 
-```
+
 php | phpmyadmin
-- 'GET /pma/scripts/setup.php HTTP/' -  https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/honeypot-alert-extensive-setupphp-scanning-detected/
-- xmlrpc.php - https://the-bilal-rizwan.medium.com/wordpress-xmlrpc-php-common-vulnerabilites-how-to-exploit-them-d8d3c8600b32
-- wlwmanifest.xml - https://community.cloudflare.com/t/is-there-a-way-to-prevent-wp-path-probing/204761/6
+- ```'GET /pma/scripts/setup.php HTTP/' ``` -  https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/honeypot-alert-extensive-setupphp-scanning-detected/
 
-systembc - Ransomware operators use SystemBC RAT as off-the-shelf Tor backdoor - https://news.sophos.com/en-us/2020/12/16/systembc/ 
-solr/admin/info/system?wt=json - https://forum.codeigniter.com/thread-75932.html
-boaform - https://www.theregister.com/2020/04/16/fiber_routers_under_fire/
-robots.txt - https://developers.google.com/search/reference/robots_txt
-'GET /manager/html/ HTTP/1.0' - https://serverfault.com/questions/384836/what-are-these-weird-access-requests
-'GET /config/getuser?index=0 HTTP/1.1' - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2020-25078
-'GET /_ignition/execute-solution HTTP/1.1'- https://www.rapid7.com/db/modules/exploit/multi/scada/inductive_ignition_rce/
-'GET /jenkins/login HTTP/1.0' - 
-'GET /setup.cgi?next_file=netgear.cfg' - https://www.exploit-db.com/exploits/43055
-```
+- ```xmlrpc.php``` - https://the-bilal-rizwan.medium.com/wordpress-xmlrpc-php-common-vulnerabilites-how-to-exploit-them-d8d3c8600b32
+- ```wlwmanifest.xml``` - https://community.cloudflare.com/t/is-there-a-way-to-prevent-wp-path-probing/204761/6
+
+- ```systembc``` - Ransomware operators use SystemBC RAT as off-the-shelf Tor backdoor - https://news.sophos.com/en-us/2020/12/16/systembc/ 
+
+- ```solr/admin/info/system?wt=json``` - https://forum.codeigniter.com/thread-75932.html
+
+- ```boaform``` - https://www.theregister.com/2020/04/16/fiber_routers_under_fire/
+
+- ```robots.txt``` - this is not malicious but it gave me a scare - https://developers.google.com/search/reference/robots_txt
+
+- ```'GET /manager/html/ HTTP/1.0'``` - https://serverfault.com/questions/384836/what-are-these-weird-access-requests
+
+- ```'GET /config/getuser?index=0 HTTP/1.1'``` - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2020-25078
+
+- ```'GET /_ignition/execute-solution HTTP/1.1'``` - https://www.rapid7.com/db/modules/exploit/multi/scada/inductive_ignition_rce/
+
+- ```'GET /jenkins/login HTTP/1.0'```- https://book.hacktricks.xyz/pentesting/pentesting-web/jenkins
+
+- ```'GET /setup.cgi?next_file=netgear.cfg'``` - https://www.exploit-db.com/exploits/43055
 
 
+## B. Web Security Vulnerabilities 
