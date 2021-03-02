@@ -58,3 +58,9 @@ I was not happy with their SD card and had an old Toshiba card lying around that
    *If you don't know how to attach the heatsinks go to [littlebird](https://www.littlebird.com.au/a/how-to/163/how-to-attach-heatsinks-to-raspberry-pi-4), their article is pretty straightforward.
 
 
+UPDATE:
+
+Changed the [case](https://www.amazon.nl/gp/product/B07XCKNM8J/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1) with a 40mm one that can keep my 12V fan.
+
+I didn't use the original fan from the case but it was also silent.
+
