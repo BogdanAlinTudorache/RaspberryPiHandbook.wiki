@@ -120,9 +120,9 @@
 
 **[Q. Log analysis and cybersecurity threats](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Q.-Log-analysis-and-cybersecurity-threats)**
 
-    a. Cybersecurity threats
+    a. Log analysis
 
-    b. Log analysis
+    b. Cybersecurity threats
 
     c. Aftermath 
 
