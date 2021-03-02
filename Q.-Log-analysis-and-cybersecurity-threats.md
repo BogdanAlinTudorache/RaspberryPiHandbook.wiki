@@ -137,3 +137,37 @@ php | phpmyadmin
 
 
 ## B. Web Security Vulnerabilities 
+
+I have to say that this sub-chapter is proving to be a bit of a headache because the subject of cyber security, web security, internet security, malware, cybersecurity types of attacks and so forth is so vast and ever changing that it's a challenge just to highlight a few cases because all are possible and probably in the ever-vulnerable world of internet. 
+
+As per [PentaSecurity](https://www.pentasecurity.com/blog/top-7-common-types-cyberattacks-web-applications/): 
+_Cyberattacks on web applications are increasingly common. As more and more governments and businesses move their services online, web applications become an easy target for cybercriminals. Web attacks are one of the biggest threats to corporate security and data security._
+
+    What is a web application?
+
+- A web application is an application program that is installed on a remote server and delivered through the internet, with the website being the user interface. Think about email, social media, and e-commerce sites – you are basically using these applications on the web without having the need to install it locally on your computer.
+
+So in other words, a web application is exactly the type of service my website was providing.
+
+As per [Cisco](https://www.cisco.com/c/en/us/products/security/common-cyberattacks.html#~how-cyber-attacks-work):
+_A cyberattack is a malicious and deliberate attempt by an individual or organization to breach the information system of another individual or organization. Usually, the attacker seeks some type of benefit from disrupting the victim’s network._
+
+Cyber threats nowadays typically consist of the following types:
+
+- Advanced Persistent Threats
+- Phishing
+- Trojans
+- Botnets
+- Ransomware
+- Distributed Denial of Service (DDoS)
+- Wiper Attacks
+- Intellectual Property Theft
+- Theft of Money
+- Data Manipulation
+- Data Destruction
+- Spyware/Malware
+- Man in the Middle (MITM)
+- Drive-By Downloads
+- Malvertising
+- Rogue Software
+- Unpatched Software
