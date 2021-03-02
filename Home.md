@@ -118,7 +118,7 @@
 
     d. Web crawler code breakdown
 
-**[Q. Log analysis and cybersecurity threats - WIP](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Q.-Log-analysis-and-cybersecurity-threats)**
+**[Q. Log analysis and cybersecurity threats](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/Q.-Log-analysis-and-cybersecurity-threats)**
 
     a. Cybersecurity threats
 
@@ -126,6 +126,7 @@
 
     c. Aftermath 
 
-    d. Linux antivirus 
 
 **[R. Cybersecurity best practices and enforcing them - TBC]
+
+    a. Linux antivirus 
