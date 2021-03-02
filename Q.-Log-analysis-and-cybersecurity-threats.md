@@ -16,13 +16,13 @@ This brings us to the first subchapter:
 
 ## A. Log analysis 
 
-Getting the logs is the easy part because I know my version of Apache, sp they are usually stored in _/var/log/apache2_ but that might differ and they might be placed in _/var/log/httpd/_ so your best change is to run:
+Getting the logs is the easy part because I know my version of Apache, so they are usually stored in _/var/log/apache2_ but that might differ and they might be placed in _/var/log/httpd/_ so your best change is to run:
 
 ```
 $ locate access.log
 ```
 
-So if we run a list in the log directory we can see the: **access.log** file and it's **archives** (access.log.x.gz) + **error.log**(which is self explanatory on what it stores) + it's **archives**(error.log.x.gz). If you would like to know more about archives please read this [article](https://ostechnix.com/how-to-archive-files-and-directories-in-linux-part-1/#:~:text=Archiving%20is%20the%20process%20of,from%20one%20system%20to%20another.).
+So if we view the files in log directory we can see the: **access.log** file and it's **archives** (access.log.x.gz) + **error.log**(which is self explanatory on what it stores) + it's **archives**(error.log.x.gz). If you would like to know more about archives please read this [article](https://ostechnix.com/how-to-archive-files-and-directories-in-linux-part-1/#:~:text=Archiving%20is%20the%20process%20of,from%20one%20system%20to%20another.).
  
 Example:
 
