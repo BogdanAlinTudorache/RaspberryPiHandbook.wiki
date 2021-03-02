@@ -172,7 +172,7 @@ Cyber threats nowadays typically consist of the following types:
 - Rogue Software
 - Unpatched Software
 
-**Part of Spyware/Malware we have: **
+**Part of Spyware/Malware we have:**
 
 - Cross Site scripting (XSS) attack - which is when a website has a vulnerability that allows the injection of scripts. Attackers exploit such vulnerabilities and inject malicious JavaScripts into the website’s database. When a user later requests these data, the user’s web browser would execute the malicious JavaScript. This would allow the attacker to steal the browser’s cookies for session hijacking1. Hackers can then use the session information to exploit additional vulnerabilities, possibly gain network information and control the user’s computer. This is especially critical for the corporate environment as one XSS attack could compromise the whole network.
 
