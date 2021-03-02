@@ -230,3 +230,21 @@ There was one guy who literally tried breaking into my web server with his usern
 
 A denial-of-service attack is when an attacker sends an enormous amount of traffic to a website in an attempt to overwhelm the hosting server to disrupt and even paralyze service. What’s more, for websites renting cloud servers with volume-based costing, they could be charged with an astronomical cost by the service provider. A distributed-denial-of-service is the same concept, except that this time, the hacker gains illegal control over a number of computers to launch the attack on a larger scale.
 
+
+***
+
+**I'm going to stop this chapter here, as it it quite lengthy, lost story short no damage was causes, I was not hacked but decided to keep it low until I start reinforcing and upgrading my security. My website was just presenting stuff like a wall keeps a posted, so all attacks hit the wall and nothing was stolen or infected.**
+
+***
+
+                                                **Congrats, you're done!**
+
+***
+
+## **Conclusion**
+
+We have learned about how to check logs.
+We have also learned about 
+We went over the example web crawler. 
+
+If you hit a problem or have feedback (which is highly welcomed) please feel free to get in touch, more details in the footer.
