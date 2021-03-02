@@ -233,7 +233,7 @@ A denial-of-service attack is when an attacker sends an enormous amount of traff
 
 ***
 
-**I'm going to stop this chapter here, as it it quite lengthy, lost story short no damage was causes, I was not hacked but decided to keep it low until I start reinforcing and upgrading my security. My website was just presenting stuff like a wall keeps a posted, so all attacks hit the wall and nothing was stolen or infected.**
+**I'm going to stop this chapter here, as it it quite lengthy, lost story short no damage was causes, I was not hacked but decided to keep it low until I start reinforcing and upgrading my security. My website was just presenting stuff like a wall keeps a posted, so all attacks hit the wall and nothing was stolen or infected. Also, I have no php on my page, nor do I have my website linked to my MySql database, but then again these attacks were not targeted, people scan the internet and look for vulnerable targets such as my website.**
 
 ***
 
@@ -243,8 +243,9 @@ A denial-of-service attack is when an attacker sends an enormous amount of traff
 
 ## **Conclusion**
 
-We have learned about how to check logs.
-We have also learned about 
-We went over the example web crawler. 
+We have learned about how to check logs and interpret the access.log file.
+We have also learned about cybersecurity and why it is important
+Finally, we went over how the internet is full of threats and my analysis of  my first hand encounter on it.
+Please don't forget about the log analyzer, it's structure can definitely come in handy when dealing which such a situation. 
 
 If you hit a problem or have feedback (which is highly welcomed) please feel free to get in touch, more details in the footer.
