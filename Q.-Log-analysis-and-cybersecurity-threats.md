@@ -108,7 +108,7 @@ This is all fine and dandy but what happens when you have a shittone of logs to 
 
 Well the answer to that is simple, and as I mentioned many times, I am lazy so **NO** -> thus I created a script [log_analyzer.sh](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/blob/main/log_analyzer.sh) that will do that for me, worth mentioning is that I had to do a bit of manual processing before I figured out which is an ok GET and which is not.
 
-The main exploits and brute force attacks this script is searching for are listed below, exactly the ones I found in my access.log files, i might have vad more malicious visits than actual traffic on the site :)).
+**The main exploits and brute force attacks this script is searching for are listed below, exactly the ones I found in my access.log files, I might have had more malicious visits than actual traffic on the site :)).**
 
 Next, I will write a short chapter on the types of malicious software and attacks we can stumble across, just as I have. 
 
