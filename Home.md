@@ -127,6 +127,12 @@
     c. Aftermath 
 
 
-**[R. Cybersecurity best practices and enforcing them - TBC]
+**[R. Cybersecurity - best practices and reinforcement  - TBC]
 
-    a. Linux antivirus 
+    a. Web server best practices
+
+    b. Antivirus 
+
+    c. Firewall
+
+    d. Intrusion prevention software
