@@ -14,7 +14,7 @@ But enough with the chit chat, let's get down to business!
 
 After my extensive research I've reached the conclusion that the bare minimum necessities with the least resource consumption are : a firewall, an antivirus and intrusion prevention software, this is besides strong passwords and user configurations with restricted access (which I had implemented from the beginning).
 
-## Antivirus
+## B. Antivirus
 
 * What is an antivirus? 
 
@@ -182,7 +182,7 @@ Apache (v6)                ALLOW       Anywhere (v6)
 
 
 
-
+## D. Intrusion prevention software
 
 
 
