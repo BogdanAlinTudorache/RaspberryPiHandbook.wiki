@@ -1,4 +1,4 @@
-**Disclaimer! Article is work in under "construction". Please bear with me as I gather my thoughts on paper.**
+**Last update: 14/03/2021**
 
 ## A. Web server best practices
 
@@ -215,6 +215,83 @@ To put it in simple terms, based on the rules that we configure and on the jails
 
 * Well, the answer is pretty simple, the ISP - internet service provided rarely allocates static IPs to your home router, so one day you might be 123.123.123.123 and the next day you might be 173.21.14.4, that also means that 173.21.14.4 can be a hacker today and a normal user tomorrow.  I know it's not a totally accurate explanation but the idea is to block the attack and not the person.
 
+
+**a. Update system**
+
+    $ sudo apt-get update
+
+**b. Install Fail2Ban**
+
+    $ sudo apt install fail2ban
+
+**c. Check status**
+
+    $ sudo systemctl status fail2ban
+
+```
+● fail2ban.service - Fail2Ban Service
+     Loaded: loaded (/lib/systemd/system/fail2ban.service; enabled; vendor preset: enabled)
+     Active: active (running) since Mon 2021-03-08 16:40:48 CET; 5 days ago
+       Docs: man:fail2ban(1)
+   Main PID: 2049 (f2b/server)
+      Tasks: 31 (limit: 9022)
+     CGroup: /system.slice/fail2ban.service
+             └─2049 /usr/bin/python3 /usr/bin/fail2ban-server -xf start
+
+Mar 08 16:40:48 ubuntu systemd[1]: Starting Fail2Ban Service...
+Mar 08 16:40:48 ubuntu systemd[1]: Started Fail2Ban Service.
+Mar 08 16:40:51 ubuntu fail2ban-server[2049]: Server ready
+```
+
+**d. Configuration**
+
+Fail2ban comes with two default files for storing the configuration, and it is wise not to modify their contents as to have a way of rolling back if something goes wrong, I must add that configuring fail2ban took me 2 days that is why I will be sharing my config file.  
+**do not touch** /etc/fail2ban/jail.conf and /etc/fail2ban/jail.d/defaults-debian.conf
+
+**create a copy of jail.conf**
+
+    $ cp /etc/fail2ban/jail.conf /etc/fail2ban/jail.local
+
+Open the .local file. I will configure only one jail example and will share my jail.local file settings which cater for almost all Apache web server vulnerabilities.
+
+    $ vi /etc/fail2ban/jail.local
+
+**jail.local breakdown** 
+
+```
+#
+# HTTP servers
+#
+
+[apache-auth]                          <-- jail name
+enabled  = true                        <-- false is when jail is inactive
+filter   = apache-auth                 <-- filter name, all filters are found under: /etc/fail2ban/filter.d
+port     = http,https                  <-- application-layer protocol
+logpath  = /var/log/apache2/error.log  <-- which log the IPS checks
+maxretry = 1                           <-- number of matches (i.e. value of the counter) which triggers ban action on the IP.
+bantime  = -1                          <-- duration (in seconds) for IP to be banned for. Negative number for "permanent" ban.
+
+```
+
+    $ ls -l /etc/fail2ban/filter.d | grep apache
+
+```
+ubuntu:filter.d/ :ls -l | grep apache
+-rw-r--r-- 1 root root 3228 Jan 11  2020 apache-auth.conf
+-rw-r--r-- 1 root root 2831 Jan 11  2020 apache-badbots.conf
+-rw-r--r-- 1 root root 1265 Jan 11  2020 apache-botsearch.conf
+-rw-r--r-- 1 root root 1619 Jan 11  2020 apache-common.conf
+-rw-r--r-- 1 root root  324 Jan 11  2020 apache-fakegooglebot.conf
+-rw-r--r-- 1 root root  511 Jan 11  2020 apache-modsecurity.conf
+-rw-r--r-- 1 root root  596 Jan 11  2020 apache-nohome.conf
+-rw-r--r-- 1 root root 1230 Jan 11  2020 apache-noscript.conf
+-rw-r--r-- 1 root root 2184 Jan 11  2020 apache-overflows.conf
+-rw-r--r-- 1 root root  362 Jan 11  2020 apache-pass.conf
+-rw-r--r-- 1 root root 1020 Jan 11  2020 apache-shellshock.conf
+```
+
+
+[Fail2ban manual](https://www.fail2ban.org/wiki/index.php/MANUAL_0_8)
 
 ***
 
