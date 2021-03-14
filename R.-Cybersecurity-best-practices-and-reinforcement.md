@@ -197,9 +197,9 @@ Apache (v6)                ALLOW       Anywhere (v6)
 
 * When looking into IPS solutions, you may also come across intrusion detection systems (IDS). Before we look into how intrusion prevention systems work, let's take a look at the difference between IPS and IDS.
 
-The main difference between IPS and IDS is the action they take when a potential incident has been detected.
+    The main difference between IPS and IDS is the action they take when a potential incident has been detected.
 
-Intrusion prevention systems control the access to an IT network and protect it from abuse and attack. I**PS are designed to monitor intrusion data and take the necessary action to prevent an attack from developing**.
+    Intrusion prevention systems control the access to an IT network and protect it from abuse and attack. I**PS are designed to monitor intrusion data and take the necessary action to prevent an attack from developing**.
 Intrusion detection systems - **IDS are not designed to block attacks and will simply monitor the network** and send alerts to systems administrators if a potential threat is detected.
 
 I will not spend more time explaining the technicalities and the theory on how IPSs and IDSs work, you can find more information in the
@@ -247,14 +247,15 @@ Mar 08 16:40:51 ubuntu fail2ban-server[2049]: Server ready
 
 **d. Configuration**
 
-Fail2ban comes with two default files for storing the configuration, and it is wise not to modify their contents as to have a way of rolling back if something goes wrong, I must add that configuring fail2ban took me 2 days that is why I will be sharing my config file.  
-**do not touch** /etc/fail2ban/jail.conf and /etc/fail2ban/jail.d/defaults-debian.conf
+Fail2ban comes with two default files for storing the configuration, and it is wise not to modify their contents as to have a way of rolling back if something goes wrong, I must add that configuring fail2ban took me 2 days that is why I will be sharing my config file.
+  
+**do not touch** /etc/fail2ban/jail.conf **and** /etc/fail2ban/jail.d/defaults-debian.conf
 
-**create a copy of jail.conf**
+***create a copy** of jail.conf that we will update/customize to our needs
 
     $ cp /etc/fail2ban/jail.conf /etc/fail2ban/jail.local
 
-Open the .local file. I will configure only one jail example and will share my jail.local file settings which cater for almost all Apache web server vulnerabilities.
+Open the **.local** file. I will configure only one jail as an example and will share below my **jail.local** file settings which cater for almost all Apache web server vulnerabilities.
 
     $ vi /etc/fail2ban/jail.local
 
@@ -292,7 +293,7 @@ ubuntu:filter.d/ :ls -l | grep apache
 -rw-r--r-- 1 root root 1020 Jan 11  2020 apache-shellshock.conf
 ```
 
-[jail.local](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/blob/main/jail.local)
+As promised the [jail.local](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/blob/main/jail.local) file.
 
 **e. Restart**
 
