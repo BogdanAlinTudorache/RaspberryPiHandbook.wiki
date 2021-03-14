@@ -302,7 +302,7 @@ After configuring you must restart and check the system status.
     $ systemctl restart fail2ban
 
 
-I this suffices, for more details please check the [Fail2ban manual](https://www.fail2ban.org/wiki/index.php/MANUAL_0_8).
+I consider this suffices, for more details please check the [Fail2ban manual](https://www.fail2ban.org/wiki/index.php/MANUAL_0_8).
 
 ***
 
@@ -312,8 +312,8 @@ I this suffices, for more details please check the [Fail2ban manual](https://www
 
 ## **Conclusion**
 
-We have learned about the bare minimum security reinforcements that you can have on your webserver.
-We have also learned about antiviruses, firewalls and intrusion prevention software
+We have learned about the bare minimum security reinforcements that you can have on your web server.
+We have also learned about antiviruses, firewalls and intrusion prevention software.
 Finally, for each subchapter we went over the installation and configuration steps.
 
 If you hit a problem or have feedback (which is highly welcomed) please feel free to get in touch, more details in the footer.
