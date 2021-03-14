@@ -127,7 +127,7 @@
     c. Aftermath 
 
 
-**[R. Cybersecurity - best practices and reinforcement  - TBC]
+**[R. Cybersecurity - best practices and reinforcement](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/R.-Cybersecurity-best-practices-and-reinforcement)**
 
     a. Web server best practices
 
