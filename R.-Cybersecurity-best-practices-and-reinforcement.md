@@ -113,6 +113,8 @@ Time: 91.890 sec (1 m 31 s)
 
     $ clamscan -r /
 
+**[ClamAv home page](https://www.clamav.net/)**
+
 **[More commands for clamav](https://askubuntu.com/questions/250290/how-do-i-scan-for-viruses-with-clamav)**
 
 
