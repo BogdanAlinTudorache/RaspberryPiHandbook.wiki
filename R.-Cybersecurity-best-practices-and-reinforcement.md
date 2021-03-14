@@ -14,6 +14,104 @@ But enough with the chit chat, let's get down to business!
 
 After my extensive research I've reached the conclusion that the bare minimum necessities with the least resource consumption are : a firewall, an antivirus and intrusion prevention software, this is besides strong passwords and user configurations with restricted access (which I had implemented from the beginning).
 
+## Antivirus
+
+* What is an antivirus? 
+
+Antivirus is a software that helps protect your computer against malware and cybercriminals. Antivirus software looks at data — web pages, files, software, applications from your device. It searches for known threats and monitors the behavior of all programs, flagging suspicious behavior. It seeks to block or remove malware as quickly as possible.
+
+
+* What does antivirus software help protect us from?
+
+The beauty of malware for hackers is its ability to gain access to or damage a computer without our knowledge. It’s important to be aware of the many different types of malicious codes, or “malware,” against which antivirus software is designed to protect:
+
+    -- Spyware: stealing sensitive information
+
+    -- Ransomware: extorting money
+
+    -- Viruses
+
+    -- Worms: spreading copies between computers 
+ 
+    -- Trojans: promising one thing but delivering another 
+
+    -- Adware: advertising
+ 
+    -- Spam: spreading unwanted email
+
+
+**a. Update system**
+
+    $ sudo apt-get update
+
+**b. Install ClamAV**
+
+    $ sudo apt-get install clamav clamav-daemon
+
+**c. Check status**
+
+    $ sudo systemctl status clamav-freshclam
+
+```
+● clamav-freshclam.service - ClamAV virus database updater
+     Loaded: loaded (/lib/systemd/system/clamav-freshclam.service; enabled; vendor preset: enabled)
+     Active: active (running) since Sun 2021-03-14 12:32:47 CET; 20min ago
+       Docs: man:freshclam(1)
+             man:freshclam.conf(5)
+             https://www.clamav.net/documents
+   Main PID: 90349 (freshclam)
+      Tasks: 1 (limit: 9022)
+     CGroup: /system.slice/clamav-freshclam.service
+             └─90349 /usr/bin/freshclam -d --foreground=true
+
+Mar 14 12:32:47 ubuntu systemd[1]: Started ClamAV virus database updater.
+Mar 14 12:32:47 ubuntu freshclam[90349]: Sun Mar 14 12:32:47 2021 -> ClamAV update process started at Sun Mar 14 12:32:47 2021
+Mar 14 12:32:47 ubuntu freshclam[90349]: Sun Mar 14 12:32:47 2021 -> daily.cld database is up to date (version: 26107, sigs: 3959602, f-level: 63, builder: raynman)
+Mar 14 12:32:47 ubuntu freshclam[90349]: Sun Mar 14 12:32:47 2021 -> main.cvd database is up to date (version: 59, sigs: 4564902, f-level: 60, builder: sigmgr)
+Mar 14 12:32:47 ubuntu freshclam[90349]: Sun Mar 14 12:32:47 2021 -> bytecode.cld database is up to date (version: 333, sigs: 92, f-level: 63, builder: awillia2)
+```
+
+**d. Update virus definition database**
+
+    Stop ClamAV
+
+    $ sudo systemctl stop clamav-freshclam
+
+    Start update
+
+    $ sudo freshclam
+
+```
+Sun Mar 14 12:56:43 2021 -> ClamAV update process started at Sun Mar 14 12:56:43 2021
+Sun Mar 14 12:56:43 2021 -> daily.cld database is up to date (version: 26107, sigs: 3959602, f-level: 63, builder: raynman)
+Sun Mar 14 12:56:43 2021 -> main.cvd database is up to date (version: 59, sigs: 4564902, f-level: 60, builder: sigmgr)
+Sun Mar 14 12:56:43 2021 -> bytecode.cld database is up to date (version: 333, sigs: 92, f-level: 63, builder: awillia2)
+```
+
+    Start ClamAV
+
+    $ sudo systemctl stop clamav-freshclam
+
+**e. Start scanning**
+
+    On a specific directory, recursively
+
+    $ sudo clamscan --infected --remove --recursive /home/ubuntu/Desktop/ 
+
+
+```
+----------- SCAN SUMMARY -----------
+Known viruses: 8509251
+Engine version: 0.102.4
+Scanned directories: 269
+Scanned files: 1471
+Infected files: 0
+Data scanned: 55.71 MB
+Data read: 33.38 MB (ratio 1.67:1)
+Time: 91.890 sec (1 m 31 s)  
+```
+
+
 ## C. Firewall 
 
 * What is a firewall?
