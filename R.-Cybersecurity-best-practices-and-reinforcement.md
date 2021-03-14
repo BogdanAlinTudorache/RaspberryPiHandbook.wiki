@@ -12,7 +12,7 @@ The most shocking one I found was this comment from the FBi: "Since the pandemic
 
 But enough with the chit chat, let's get down to business!
 
-After my extensive research I've reached the conclusion that the bare minimum I have to install are: a firewall, an antivirus and intrusion prevention software, this is besides strong passwords and user configurations with restricted access (which I already had in implemented).
+After my extensive research I've reached the conclusion that the bare minimum necessities with the least resource consumption are : a firewall, an antivirus and intrusion prevention software, this is besides strong passwords and user configurations with restricted access (which I had implemented from the beginning).
 
 ## C. Firewall 
 
@@ -95,8 +95,8 @@ Apache (v6)                ALLOW       Anywhere (v6)
 
 ## **Conclusion**
 
-We have learned about 
-We have also learned about 
-Finally, we went over how the 
+We have learned about the bare minimum security reinforcements that you can have on your webserver.
+We have also learned about antiviruses, firewalls and intrusion prevention software
+Finally, for each subchapter we went over the installation and configuration steps.
 
 If you hit a problem or have feedback (which is highly welcomed) please feel free to get in touch, more details in the footer.
