@@ -98,7 +98,6 @@ Sun Mar 14 12:56:43 2021 -> bytecode.cld database is up to date (version: 333, s
 
     $ sudo clamscan --infected --remove --recursive /home/ubuntu/Desktop/ 
 
-
 ```
 ----------- SCAN SUMMARY -----------
 Known viruses: 8509251
@@ -110,6 +109,12 @@ Data scanned: 55.71 MB
 Data read: 33.38 MB (ratio 1.67:1)
 Time: 91.890 sec (1 m 31 s)  
 ```
+    Full computer scan
+
+    $ clamscan -r /
+
+**[More commands for clamav](https://askubuntu.com/questions/250290/how-do-i-scan-for-viruses-with-clamav)**
+
 
 
 ## C. Firewall 
@@ -127,6 +132,7 @@ I'm not going to go into details as there are tons of articles online regarding 
 ![firewall_diagram](http://drive.google.com/uc?export=view&id=1Vb6WqvNpOFJWQGKTVzdVkYCQjDLOcyO5) 
 
 [Image source](https://opensource.com/article/18/9/linux-iptables-firewalld)
+
 
 ### Uncomplicated firewall UFW
  
