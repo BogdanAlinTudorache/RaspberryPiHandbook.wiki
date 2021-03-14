@@ -182,13 +182,38 @@ Apache (v6)                ALLOW       Anywhere (v6)
 
 
 
-## D. Intrusion prevention software
+## D. Intrusion prevention software - IPS
+
+* What is an intrusion prevention system?
+
+* An intrusion prevention system (IPS) is a form of network security that works to detect and prevent identified threats. Intrusion prevention systems continuously monitor your network, looking for possible malicious incidents and capturing information about them. The IPS reports these events to system administrators and takes preventative action, such as closing access points and configuring firewalls to prevent future attacks. IPS solutions can also be used to identify issues with corporate security policies, deterring employees and network guests from violating the rules these policies contain.
+
+
+**Wait, that sounds familiar, hmm, what about Intrusion Detection Systems?**
+
+* IPS and IDS - What is the Difference?
+
+* When looking into IPS solutions, you may also come across intrusion detection systems (IDS). Before we look into how intrusion prevention systems work, let's take a look at the difference between IPS and IDS.
+
+The main difference between IPS and IDS is the action they take when a potential incident has been detected.
+
+Intrusion prevention systems control the access to an IT network and protect it from abuse and attack. I**PS are designed to monitor intrusion data and take the necessary action to prevent an attack from developing**.
+Intrusion detection systems - **IDS are not designed to block attacks and will simply monitor the network** and send alerts to systems administrators if a potential threat is detected.
+
+I will not spend more time explaining the technicalities and the theory on how IPSs and IDSs work, you can find more information in the
+[full article from forcepoint](https://www.forcepoint.com/cyber-edu/intrusion-prevention-system-ips#:~:text=An%20intrusion%20prevention%20system%20(IPS)%20is%20a%20form%20of%20network,and%20capturing%20information%20about%20them.)
 
 
 
+### Fail2Ban
 
+As per their homepage: Fail2ban scans log files (e.g. /var/log/apache/error_log) and bans IPs that show the malicious signs -- too many password failures, seeking for exploits, etc. Generally Fail2Ban is then used to update firewall rules to reject the IP addresses for a specified amount of time, although any arbitrary other action (e.g. sending an email) could also be configured. Out of the box Fail2Ban comes with filters for various services (apache, courier, ssh, etc).
 
+To put it in simple terms, based on the rules that we configure and on the jails we have installed fail2ban is able to monitor both access.log and error.log files from Apache2 and ban ip addresses for a certain amount of time. 
 
+* But wait, you might ask yourself, why don't we ban that malicious ip for life? 
+
+* Well, the answer is pretty simple, the ISP - internet service provided rarely allocates static IPs to your home router, so one day you might be 123.123.123.123 and the next day you might be 173.21.14.4, that also means that 173.21.14.4 can be a hacker today and a normal user tomorrow.  I know it's not a totally accurate explanation but the idea is to block the attack and not the person.
 
 
 ***
