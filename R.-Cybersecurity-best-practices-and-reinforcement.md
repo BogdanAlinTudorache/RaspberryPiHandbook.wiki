@@ -24,10 +24,52 @@ I'm not going to go into details as there are tons of articles online regarding 
 
 ![firewall_diagram](http://drive.google.com/uc?export=view&id=1Vb6WqvNpOFJWQGKTVzdVkYCQjDLOcyO5) 
 
-[Source](https://opensource.com/article/18/9/linux-iptables-firewalld)
+[Image source](https://opensource.com/article/18/9/linux-iptables-firewalld)
+
+### Uncomplicated firewall UFW
+ 
+UFW, is a front-end to iptables. Its main goal is to make managing your firewall drop-dead simple and to provide an easy-to-use interface. It’s well-supported and popular in the Linux community—even installed by default in a lot of distros. As such, it’s a great way to get started securing your server.
 
 
-   A. Installing UF
+**a. Installing UFW**
+
+    $ sudo apt-get install ufw
+
+**b. Enable UFW**
+
+    $ sudo ufw enable
+
+**c. Check status**
+
+    $ sudo ufw status
+
+**d. Adding rules**
+
+I only want to add rules that allow traffic from Apache and from my internal ip address.
+
+    $ sudo ufw allow 'Apache'
+
+    $ sudo ufw allow from 192.168.1.21 to any port 22 proto tcp
+
+**e. Verifying your configuration**
+
+```
+$ sudo ufw status
+Status: active
+
+To                         Action      From
+--                         ------      ----
+Apache                     ALLOW       Anywhere                  
+Anywhere                   ALLOW       192.168.1.21              
+22/tcp                     ALLOW       192.168.1.21              
+Apache (v6)                ALLOW       Anywhere (v6)  
+```
+
+**Additional resources**
+
+[Quick and dirty from Digital Ocean](https://www.digitalocean.com/community/tutorials/how-to-setup-a-firewall-with-ufw-on-an-ubuntu-and-debian-cloud-server)
+
+[More commands](https://www.linode.com/docs/guides/configure-firewall-with-ufw/)
 
 
 
