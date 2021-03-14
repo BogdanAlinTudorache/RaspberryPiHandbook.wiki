@@ -8,7 +8,7 @@ In the noon of this pandemic and of ever present lockdowns, cybersecurity risks 
 
 Just to get an idea oh how bad things are and why cybersecurity is a mission critical and detrimental business I recommend that you read this [report](https://www.varonis.com/blog/cybersecurity-statistics/) on 2020 statistics.
 
-The most shocking one I found was this comment from the FBi: "Since the pandemic began, the FBI reported a 300% increase in reported cybercrimes."
+The most shocking one I found was this comment from the Fbi: "Since the pandemic began, the FBI reported a 300% increase in reported cybercrimes."
 
 But enough with the chit chat, let's get down to business!
 
