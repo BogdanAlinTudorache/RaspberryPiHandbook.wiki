@@ -290,8 +290,16 @@ ubuntu:filter.d/ :ls -l | grep apache
 -rw-r--r-- 1 root root 1020 Jan 11  2020 apache-shellshock.conf
 ```
 
+[jail.local](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/blob/main/jail.local)
 
-[Fail2ban manual](https://www.fail2ban.org/wiki/index.php/MANUAL_0_8)
+**e. Restart**
+
+After configuring you must restart and check the system status.
+
+    $ systemctl restart fail2ban
+
+
+I this suffices, for more details please check the [Fail2ban manual](https://www.fail2ban.org/wiki/index.php/MANUAL_0_8).
 
 ***
 
