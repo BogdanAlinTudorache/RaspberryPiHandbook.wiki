@@ -20,7 +20,7 @@ But enough with the chit chat, let's get down to business!
 
     A firewall can be hardware, software, or both.
 
-I'm not going to go into details as there are tons of articles online regarding what firewalls are and how they can help you, what I am going to mention is the fact that you _can also use firewalls to restrict access only for certain IPs, routes or people, _and that is exactly what I did.
+I'm not going to go into details as there are tons of articles online regarding what firewalls are and how they can help you, what I am going to mention is the fact that you _can also use firewalls to restrict access only for certain IPs, routes or people,_ and that is exactly what I did.
 
 ![firewall_diagram](http://drive.google.com/uc?export=view&id=1Vb6WqvNpOFJWQGKTVzdVkYCQjDLOcyO5) 
 
