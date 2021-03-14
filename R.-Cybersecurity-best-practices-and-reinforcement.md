@@ -22,7 +22,7 @@ But enough with the chit chat, let's get down to business!
 
 I'm not going to go into details as there are tons of articles online regarding what firewalls are and how they can help you, what I am going to mention is the fact that you _can also use firewalls to restrict access only for certain IPs, routes or people, _and that is exactly what I did.
 
-![https://opensource.com/sites/default/files/uploads/iptables1.jpg](firewall diagram)
+![firewall_diagram](http://drive.google.com/uc?export=view&id=1Vb6WqvNpOFJWQGKTVzdVkYCQjDLOcyO5) 
 
 [Source](https://opensource.com/article/18/9/linux-iptables-firewalld)
 
