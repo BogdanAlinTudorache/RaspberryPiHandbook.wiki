@@ -37,7 +37,7 @@ The beauty of malware for hackers is its ability to gain access to or damage a c
 
     -- Adware: advertising
  
-    -- Spam: spreading unwanted email
+    -- Spam: spreading unwanted emails
 
 
 **a. Update system**
