@@ -23,7 +23,7 @@ Antivirus is a software that helps protect your computer against malware and cyb
 
 * What does antivirus software help protect us from?
 
-The beauty of malware for hackers is its ability to gain access to or damage a computer without our knowledge. It’s important to be aware of the many different types of malicious codes, or “malware,” against which antivirus software is designed to protect:
+The beauty of malware for hackers is its ability to gain access to or damage a computer without our knowledge. It’s important to be aware of the many different types of _mal_icious soft_ware_, or “mal-ware” against which antivirus software is designed to protect:
 
     -- Spyware: stealing sensitive information
 
