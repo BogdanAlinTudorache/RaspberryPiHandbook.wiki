@@ -4,7 +4,7 @@
 
 In the previous chapter we discussed about the perils of the world wide web as discovered on my very own web server, now we will extend that chapter with what are the best practices to stay safe and how to reinforce them.
 
-In the noon of this pandemic and of ever present lockdowns, cybersecurity risks discoveries and attacks have risen, people are staying more indoors and hackers are too, definitely thriving and getting ever more creative in terms of automations, penetration method attacks and code complexity, nobody is safe and at the increasing rate of technology development I do foresee a slowdown in these maleficent/malevolent/ill intentions. 
+In the noon of this pandemic and of ever present lockdowns, cybersecurity risks discoveries and attacks have risen, people are staying more indoors and hackers are too, definitely thriving and getting ever more creative in terms of automations, penetration method attacks and code complexity, nobody is safe and at the increasing rate of technology development I do not foresee a slowdown in these maleficent/malevolent/ill intentions. 
 
 Just to get an idea oh how bad things are and why cybersecurity is a mission critical and detrimental business I recommend that you read this [report](https://www.varonis.com/blog/cybersecurity-statistics/) on 2020 statistics.
 
