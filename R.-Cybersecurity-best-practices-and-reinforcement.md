@@ -1,5 +1,7 @@
 **Disclaimer! Article is work in under "construction". Please bear with me as I gather my thoughts on paper.**
 
+## A. Web server best practices
+
 In the previous chapter we discussed about the perils of the world wide web as discovered on my very own web server, now we will extend that chapter with what are the best practices to stay safe and how to reinforce them.
 
 In the noon of this pandemic and of ever present lockdowns, cybersecurity risks discoveries and attacks have risen, people are staying more indoors and hackers are too, definitely thriving and getting ever more creative in terms of automations, penetration method attacks and code complexity, nobody is safe and at the increasing rate of technology development I do foresee a slowdown in these maleficent/malevolent/ill intentions. 
@@ -10,7 +12,9 @@ The most shocking one I found was this comment from the FBi: "Since the pandemic
 
 But enough with the chit chat, let's get down to business!
 
-## A. Firewall 
+After my extensive research I've reached the conclusion that the bare minimum I have to install are: a firewall, an antivirus and intrusion prevention software, this is besides strong passwords and user configurations with restricted access (which I already had in implemented).
+
+## C. Firewall 
 
 * What is a firewall?
 
