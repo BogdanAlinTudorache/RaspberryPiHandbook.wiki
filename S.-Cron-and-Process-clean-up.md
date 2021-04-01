@@ -162,7 +162,7 @@ Well you **kill** it!
 And I'm not even joking, but how can we do that?
 
 Well the answer is pretty simple, all we need is the PID - process id.
-
+```
 $ :ps -ef | grep python
 root        1976       1  0 15:25 ?        00:00:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
 root        2049       1  0 15:25 ?        00:00:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
@@ -201,11 +201,24 @@ We schedule it in crontab!
 
 > crontab -e
 ```
-*/10 * * * * /home/ubuntu/Desktop/test.sh  2> /home/ubuntu/Desktop/test_error.log <-- run test.sh every 10 minutes and write only errors to test_error.log
+*/10 * * * * /home/ubuntu/Desktop/test.sh  2> /home/ubuntu/Desktop/test_error.log 
 
 */15 * * * * /home/ubuntu/Desktop/process_killer.sh
 ```
 
-This way your small raspberry pi will never run out of resources.
+**This way your small Raspberry Pi will never run out of resources.**
 
 
+***
+
+                                                **Congrats, you're done!**
+
+***
+
+## **Conclusion**
+
+We have learned about cron, cron tabs and how to schedule cron jobs.
+
+We have also learned about processes and how to view them and kill them.
+
+If you hit a problem or have feedback (which is highly welcomed) please feel free to get in touch, more details in the footer.
