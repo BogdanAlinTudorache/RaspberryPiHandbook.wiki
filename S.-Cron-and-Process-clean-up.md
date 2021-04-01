@@ -97,7 +97,7 @@ You can run the **cat** command or cat with **grep** ( cat /var/log/syslog | gre
 
 ```
 
-# B. Process clean up
+# B. Processes
 
 ## 1. Processes and how to check them
 
@@ -125,7 +125,7 @@ TIME	Total execution time for the process
 CMD	Command
 
 ```
-ubuntu:etc/ :ps -ef | head
+$ :ps -ef | head
 UID          PID    PPID  C STIME TTY          TIME CMD
 root           1       0  0 15:25 ?        00:00:04 /sbin/init fixrtc splash splash
 root           2       0  0 15:25 ?        00:00:00 [kthreadd]
@@ -152,5 +152,60 @@ Htop is almost the same as top but you can interact with it by clicking in the C
 
 ![htop_example](http://drive.google.com/uc?export=view&id=1CFgO_tstT52ftRc7cmWM4bWvdec3wFpm)
 
+
+# C. Processes clean up
+
+Let's say a process ends badly or is stuck in a loop when a script is ran, but you want it to stop eating resources (both CPU and RAM), what do you do?
+
+Well you **kill** it!
+
+And I'm not even joking, but how can we do that?
+
+Well the answer is pretty simple, all we need is the PID - process id.
+
+$ :ps -ef | grep python
+root        1976       1  0 15:25 ?        00:00:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+root        2049       1  0 15:25 ?        00:00:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root        2052       1  0 15:25 ?        00:01:16 /usr/bin/python3 /usr/bin/fail2ban-server -xf start
+ubuntu     14916    5330  1 18:01 pts/1    00:00:00 watch -n 2 python test
+ubuntu     14926    5556  0 18:02 pts/3    00:00:00 grep python
+```
+
+Let's immagine the **watch** command has gone rogue and we want to stop it.
+
+``` 
+$ :kill 14916
+```
+
+We search for it again, but it is not there.
+
+```
+$ :ps -ef | grep python
+root        1976       1  0 15:25 ?        00:00:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+root        2049       1  0 15:25 ?        00:00:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root        2052       1  0 15:25 ?        00:01:16 /usr/bin/python3 /usr/bin/fail2ban-server -xf start
+ubuntu     14999    5556  0 18:03 pts/3    00:00:00 grep python
+```
+
+* But what if we have 20 or 100 processes that are rogue and need to be killed?
+
+* Well, for sure we will not kill them one by one, we will use this [process_killer.sh](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/blob/main/process_killer.sh) script.
+
+**But wait!** there is more.
+
+What if we don't want to have to run this process everytime we see something bad, what if we want it to be part of the **cleanup crew** and once your scripts should be run running it comes and sweeps the process table? 
+
+Well nothing simpler!! 
+
+We schedule it in crontab!
+
+> crontab -e
+```
+*/10 * * * * /home/ubuntu/Desktop/test.sh  2> /home/ubuntu/Desktop/test_error.log <-- run test.sh every 10 minutes and write only errors to test_error.log
+
+*/15 * * * * /home/ubuntu/Desktop/process_killer.sh
+```
+
+This way your small raspberry pi will never run out of resources.
 
 
