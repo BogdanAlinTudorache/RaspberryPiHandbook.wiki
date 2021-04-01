@@ -108,4 +108,49 @@ You can run the **cat** command or cat with **grep** ( cat /var/log/syslog | gre
     Linux is a multitasking operating system, which means that multiple programs can be running at the same time (processes are also known as tasks). Each process has the illusion that it is the only process on the computer. The tasks share common processing resources (like CPU and memory).
 
 
+### a.The simplest way to check a process is by using the ps (**process status**) command.
+
+This link summarises pretty well what you need to know so I recommend you check this techmi[techmint](https://www.tecmint.com/ps-command-examples-for-linux-process-monitoring/) article.
+
+What we need to know for now and what we will use is: ``` ps -ef``` and from it we need to know the header and what those values mean.
+
+Item	Description
+USER	User login name
+PID	Process ID
+PPID	Parent process ID
+C	CPU utilization of process
+STIME	Start time of process
+TTY	Controlling workstation for the process
+TIME	Total execution time for the process
+CMD	Command
+
+```
+ubuntu:etc/ :ps -ef | head
+UID          PID    PPID  C STIME TTY          TIME CMD
+root           1       0  0 15:25 ?        00:00:04 /sbin/init fixrtc splash splash
+root           2       0  0 15:25 ?        00:00:00 [kthreadd]
+root           3       2  0 15:25 ?        00:00:00 [rcu_gp]
+root           4       2  0 15:25 ?        00:00:00 [rcu_par_gp]
+root           8       2  0 15:25 ?        00:00:00 [mm_percpu_wq]
+root           9       2  0 15:25 ?        00:00:01 [ksoftirqd/0]
+root          10       2  0 15:25 ?        00:00:03 [rcu_preempt]
+root          11       2  0 15:25 ?        00:00:00 [migration/0]
+root          12       2  0 15:25 ?        00:00:00 [idle_inject/0]
+```
+
+### b. The second way you can check processes is using the **top** command
+
+Press q to exit from the top session and h to get help.
+
+**top** gives you a realtime cli view on processes, the same as a "Task Manager" - Windows or "Activity Monitor" - Mac or "System Monitor" - Linux Desktop.
+
+![top_example](http://drive.google.com/uc?export=view&id=yQybypRT1PEj8aka-OiubGdbajjUr8kb)
+
+### c. The third way you can check processes is using **htop** command.
+
+Htop is almost the same as top but you can interact with it by clicking in the CLI.
+
+![htop_example](http://drive.google.com/uc?export=view&id=1CFgO_tstT52ftRc7cmWM4bWvdec3wFpm)
+
+
 
