@@ -72,10 +72,12 @@ I highly recommend using the [crontab guru](https://crontab.guru/) to test your 
 
 */10 * * * * /home/ubuntu/Desktop/test.sh  <-- run test.sh script every 10 minutes
 
-
 */10 * * * * /home/ubuntu/Desktop/test.sh  > /home/ubuntu/Desktop/test.log <-- run test.sh every 10 minutes and append results to test.log
 
 */10 * * * * /home/ubuntu/Desktop/test.sh  >> /home/ubuntu/Desktop/test.log <-- run test.sh every 10 minutes and overwrite results to test.log
 
 */10 * * * * /home/ubuntu/Desktop/test.sh  2> /home/ubuntu/Desktop/test_error.log <-- run test.sh every 10 minutes and write only errors to test_error.log
 
+*/10 * * * * /home/ubuntu/Desktop/test.sh >/dev/null 2>&1 <-- run test.sh every 10 minutes and discard any output
+
+```
