@@ -62,3 +62,20 @@ Very important to memorise below structure!
 
 ![crontab_structure](http://drive.google.com/uc?export=view&id=1meSBZESHw99AyzlJTx8_0XdgJZf-mfCW) 
 
+
+## 4. Crontab example
+
+I highly recommend using the [crontab guru](https://crontab.guru/) to test your configuration because I know how painful and frustrating is to wait for a cronjob to run and then it does nothing.
+
+```
+* * * * * /home/ubuntu/Desktop/test.sh  <-- run test.sh script every minute
+
+*/10 * * * * /home/ubuntu/Desktop/test.sh  <-- run test.sh script every 10 minutes
+
+
+*/10 * * * * /home/ubuntu/Desktop/test.sh  > /home/ubuntu/Desktop/test.log <-- run test.sh every 10 minutes and append results to test.log
+
+*/10 * * * * /home/ubuntu/Desktop/test.sh  >> /home/ubuntu/Desktop/test.log <-- run test.sh every 10 minutes and overwrite results to test.log
+
+*/10 * * * * /home/ubuntu/Desktop/test.sh  2> /home/ubuntu/Desktop/test_error.log <-- run test.sh every 10 minutes and write only errors to test_error.log
+
