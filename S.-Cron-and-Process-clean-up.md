@@ -94,3 +94,16 @@ You can run the **cat** command or cat with **grep** ( cat /var/log/syslog | gre
      Apr  1 17:10:01 ubuntu CRON[11864]: (ubuntu) CMD (/home/ubuntu/Desktop/test.sh  2> /home/ubuntu/Desktop/test_error.log) 
 
 ```
+
+# B. Process clean up
+
+## 1. Processes and how to check them
+
+* Before we go into the details, let's first answer: What is a process?
+
+* Simple answer, an **instance** of a running program is called a **process**. Every time you run a shell command, a program is run and a process is created for it. Each process in Linux has a process id (PID) and it is associated with a particular user and group account.
+
+Linux is a multitasking operating system, which means that multiple programs can be running at the same time (processes are also known as tasks). Each process has the illusion that it is the only process on the computer. The tasks share common processing resources (like CPU and memory).
+
+
+
