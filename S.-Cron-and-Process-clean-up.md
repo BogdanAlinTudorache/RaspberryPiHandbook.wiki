@@ -99,7 +99,7 @@ You can run the **cat** command or cat with **grep** ( cat /var/log/syslog | gre
 
 # B. Processes
 
-## 1. Processes and how to check them
+## Processes and how to check them
 
 * Before we go into the details, let's first answer: What is a process?
 
