@@ -81,3 +81,16 @@ I highly recommend using the [crontab guru](https://crontab.guru/) to test your 
 */10 * * * * /home/ubuntu/Desktop/test.sh >/dev/null 2>&1 <-- run test.sh every 10 minutes and discard any output
 
 ```
+
+## 5. Crontab log
+
+Logs are saved in **/var/log/syslog**. Here you can check if the cron job ran successfully or ended in error or even if it did not run.
+
+You can run the **cat** command or cat with **grep** ( cat /var/log/syslog | grep CRON)
+
+```
+    $ cat /var/log/syslog
+
+     Apr  1 17:10:01 ubuntu CRON[11864]: (ubuntu) CMD (/home/ubuntu/Desktop/test.sh  2> /home/ubuntu/Desktop/test_error.log) 
+
+```
