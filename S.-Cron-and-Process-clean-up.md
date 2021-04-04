@@ -144,7 +144,7 @@ Press q to exit from the top session and h to get help.
 
 **top** gives you a realtime cli view on processes, the same as a "Task Manager" - Windows or "Activity Monitor" - Mac or "System Monitor" - Linux Desktop.
 
-![top_example](http://drive.google.com/uc?export=view&id=yQybypRT1PEj8aka-OiubGdbajjUr8kb)
+![top_example](http://drive.google.com/uc?export=view&id=1yQybypRT1PEj8aka-OiubGdbajjUr8kb)
 
 ### c. The third way you can check processes is using **htop** command.
 
