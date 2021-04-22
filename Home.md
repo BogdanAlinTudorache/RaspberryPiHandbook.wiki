@@ -137,8 +137,10 @@
 
     d. Intrusion prevention software
 
-**[Cron and Process clean up](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/S.-Cron-and-Process-clean-up)**
+**[S.Cron and Process clean up](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/S.-Cron-and-Process-clean-up)**
 
      a. Cron
      
      b. Process clean up
+
+**[T. Email notification](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/T.-Email-notification)
