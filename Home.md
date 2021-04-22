@@ -143,4 +143,4 @@
      
      b. Process clean up
 
-**[T. Email notification](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/T.-Email-notification)
+**[T. Email notification](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/wiki/T.-Email-notification)**
