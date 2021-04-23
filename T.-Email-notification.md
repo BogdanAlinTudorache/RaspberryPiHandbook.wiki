@@ -26,9 +26,39 @@ In order to activate this setting that is default as "No", you must:
 
 ![less_secure_apps](http://drive.google.com/uc?export=view&id=17beocWZ5xStVtYjr5IoYd8eiOQHKIEE3) 
 
+### b. Credentials
 
+In order to access our newly created email address we must user our credentials to log in but it's definitely** not a good practice **to leave them in plain text, thus we will create a [credentials.py](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/blob/main/credentials.py) file in which we will fill in the **mail_address** and **mail_password**.
 
+The credentials.py file must have **restricted** access thus we will set it with "Owner Only" permissions.
 
+    $ chmod 700 credentials.py
+
+## B. Automatic email notification script
+
+I will not go into depth with this as it is a pretty simple function, I will write a small code break down but you can find the full script in the [email_notification.py](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/blob/main/email_notification.py) file.
+
+**Code Breakdown**
+
+```
+def send_mail(body, to,cc,bcc, todays_date, sender, password ):
+    # this part of the code is where we create the message as a MIME - Multipurpose Internet Mail Extensions 
+    message = MIMEMultipart()
+    message['Subject'] = 'Automatic email notification | '+todays_date
+    message['From'] = sender
+    message['To'] = ','.join(to)
+    message['Cc'] = ','.join(cc)
+    message['Bcc']= ','.join(bcc)
+    # this part is where we create the body of the email, everything is written in HTML
+    body_content ="Hey, <br><br> Please note that a tiny Rapsberry PI webserver says:<b> "+body +"</b><br><br>Best regards,<br>Bogdan"
+    message.attach(MIMEText(body_content, "html"))
+    msg_body = message.as_string() # the message body must be a string
+    server = smtplib.SMTP_SSL("smtp.gmail.com", 465) #this part is where we use the Secure Socket Layer to connect to the Simple Mail Transfer Protocol
+    server.login(sender, password) # this part is where we log into our Gmail account
+    server.sendmail(sender, (to+cc+bcc), msg_body) #this is where we actually send the email
+    server.quit() # this is where we close the connection to the server
+
+```
 
 
 
