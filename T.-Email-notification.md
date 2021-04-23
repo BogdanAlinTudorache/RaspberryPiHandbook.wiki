@@ -74,7 +74,7 @@ def send_mail(body, to,cc,bcc, todays_date, sender, password ):
 **Result:**
 
 
-![hello_from_the_server_side](http://drive.google.com/uc?export=view&id=1eND8yxI0NeeJYjGqDBWbvVIL0hQ-qBQT) 
+![hello_from_the_server_side](http://drive.google.com/uc?export=view&id=1S-bVsXWQ456YmBBepaWVoBlrenBpblkO) 
 
 
 
