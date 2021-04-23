@@ -49,27 +49,32 @@ def send_mail(body, to,cc,bcc, todays_date, sender, password ):
     message['To'] = ','.join(to)
     message['Cc'] = ','.join(cc)
     message['Bcc']= ','.join(bcc)
+
     # this part is where we create the body of the email, everything is written in HTML
     body_content ="Hey, <br><br> Please note that a tiny Rapsberry PI webserver says:<b> "+body +"</b><br><br>Best regards,<br>Bogdan"
     message.attach(MIMEText(body_content, "html"))
-    msg_body = message.as_string() # the message body must be a string
-    server = smtplib.SMTP_SSL("smtp.gmail.com", 465) #this part is where we use the Secure Socket Layer to connect to the Simple Mail Transfer Protocol
-    server.login(sender, password) # this part is where we log into our Gmail account
-    server.sendmail(sender, (to+cc+bcc), msg_body) #this is where we actually send the email
-    server.quit() # this is where we close the connection to the server
+
+    # the message body must be a string
+    msg_body = message.as_string() 
+
+    # this part is where we use the Secure Socket Layer to connect to the Simple Mail Transfer Protocol
+    server = smtplib.SMTP_SSL("smtp.gmail.com", 465) 
+
+    # this part is where we log into our Gmail account
+    server.login(sender, password) 
+
+    # this is where we actually send the email
+    server.sendmail(sender, (to+cc+bcc), msg_body) 
+
+    # this is where we close the connection to the server
+    server.quit() 
 
 ```
 
+**Result:**
 
 
-
-
-
-
-
-
-
-
+![hello_from_the_server_side](http://drive.google.com/uc?export=view&id=1eND8yxI0NeeJYjGqDBWbvVIL0hQ-qBQT) 
 
 
 
@@ -81,6 +86,8 @@ def send_mail(body, to,cc,bcc, todays_date, sender, password ):
 
 ## **Conclusion**
 
-We have learned about sending automatic emails.
+We have learned about the prerequisite steps we need to take in order to be able to send server side email in a secure fashion.
+
+We have learned about the script we can use to send automatic emails.
 
 If you hit a problem or have feedback (which is highly welcomed) please feel free to get in touch, more details in the footer.
