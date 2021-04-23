@@ -28,7 +28,7 @@ In order to activate this setting that is default as "No", you must:
 
 ### b. Credentials
 
-In order to access our newly created email address we must user our credentials to log in but it's definitely ** not a good practice ** to leave them in plain text, thus we will create a [credentials.py](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/blob/main/credentials.py) file in which we will fill in the **mail_address** and **mail_password**.
+In order to access our newly created email address we must user our credentials to log in but it's definitely **not a good practice** to leave them in plain text, thus we will create a [credentials.py](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/blob/main/credentials.py) file in which we will fill in the **mail_address** and **mail_password**.
 
 The credentials.py file must have **restricted** access thus we will set it with "Owner Only" permissions.
 
