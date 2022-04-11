@@ -17,6 +17,8 @@ https://drive.google.com/file/d/1MTHBtw8qCpni3fY49WcYO0zkqkOmIeru/view?usp=shari
 
 # Contact: 
 
+### 🍓  [BN Edu](http://edu.berrynews.org)
+
 ### 🐣  [BT Twitter](https://twitter.com/b_tudorache)
 
 ### 🐣🤖  [BN Twitter](https://twitter.com/berrynewsorg)
