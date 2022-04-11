@@ -1,3 +1,3 @@
 ### Soon
 
-<img width="730" alt="image" src="https://user-images.githubusercontent.com/49557352/162802161-31c83bd1-0269-4190-b7ba-d51ca62991b6.png">
+<img width="677" alt="image" src="https://user-images.githubusercontent.com/49557352/162803112-b371606b-ee61-4d61-a311-3914a1c250ea.png">
