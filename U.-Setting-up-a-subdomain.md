@@ -15,7 +15,7 @@ Funny enough this is also very simple if you know the right steps.
 We want to create a subdomain that points to a subdirectory of our webserver.
 We do not want to create a subdomain that points to a different IP, but if we wanted that we would have changed only the DNS settings.
 
-## B. Modifying the apache config
+## B. Modifying the apache2 config
 
 1. We will create the subdomain directory first.
 
@@ -64,9 +64,10 @@ Go to `/var/www/html` and create a subdirectory : `mkdir education`
 
 Server side config is done. Now moving to GoDaddy config.
 
-## C. GoDaddy
+## C. Subdomain in GoDaddy
 
-I always have problems navigating into their website and it takes me at least 15 minutes to figure out where I made the changes 
+I always have problems navigating into their website and it takes me at least 15 minutes to figure out where I made the changes; so this is me writing everything down.
+ 
 
 1. Log into GoDaddy 
    In the top right corner, click on the dropdown arrow and choose "My Products"
@@ -91,6 +92,10 @@ I always have problems navigating into their website and it takes me at least 15
 ```
 
 ![image](https://user-images.githubusercontent.com/49557352/163004124-d58e60d8-acb8-49b0-8b6d-01c8ccf6cfcc.png)
+
+Now all that's left is to wait, they say at most 48H to fully replicate (believe them!)
+
+
  
 
 
