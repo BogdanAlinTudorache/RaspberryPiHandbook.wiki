@@ -55,8 +55,43 @@ Go to `/var/www/html` and create a subdirectory : `mkdir education`
 </VirtualHost>
 
 ```
-3. Copy the [index.html](bla bla) file into the `edu/` directory
+3. Copy the [index.html](https://github.com/BogdanAlinTudorache/RaspberryPiHandbook/blob/main/index.html) file into the `edu/` directory
+
+
 4. Restart apache2
 
-`sudo systemctl restart apache2`
+    `sudo systemctl restart apache2`
+
+Server side config is done. Now moving to GoDaddy config.
+
+## C. GoDaddy
+
+I always have problems navigating into their website and it takes me at least 15 minutes to figure out where I made the changes 
+
+1. Log into GoDaddy 
+   In the top right corner, click on the dropdown arrow and choose "My Products"
+
+![Screenshot2022_04_12_175356](https://user-images.githubusercontent.com/49557352/163003582-e5d90553-81b7-485e-889f-2455b5e2fd1d.jpg)
+
+
+
+2. Manage DNS
+    In your product page, click on the 3 dots for the product you want to add the subdomain
+
+![image](https://user-images.githubusercontent.com/49557352/163003086-1f3bdd7d-4b66-40db-8a71-f4d99a8c93fc.png)
+
+
+3. Add the subdomain
+
+    Click on ADD;
+``` Type: CNAME
+    Name: edu (_exact name as subdirectory config_)
+    Value: berrynews.org (_exact name of your domain_)
+
+```
+
+![image](https://user-images.githubusercontent.com/49557352/163004124-d58e60d8-acb8-49b0-8b6d-01c8ccf6cfcc.png)
+ 
+
+
 
