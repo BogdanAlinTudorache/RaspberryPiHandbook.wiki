@@ -96,7 +96,20 @@ I always have problems navigating into their website and it takes me at least 15
 Now all that's left is to wait, they say at most 48H to fully replicate (believe them!)
 
 
- 
+ ***
+
+                                                **Congrats, you're done!**
+
+***
+
+## **Conclusion**
+
+We have learned how to set up a subdomain that is pointing to the same IP as the original domain's IP.
+
+We have also learned that this must be done in apache as well as in your DNS provider's page, and we must restart apache, always!
+
+If you hit a problem or have feedback (which is highly welcomed) please feel free to get in touch, more details in the footer.
+
 
 
 
