@@ -50,10 +50,13 @@ Go to `/var/www/html` and create a subdirectory : `mkdir education`
 <VirtualHost *:80>
     ServerName berrynews.org
     DocumentRoot /var/www/html/
-
     ErrorLog ${APACHE_LOG_DIR}/error.log
     CustomLog ${APACHE_LOG_DIR}/access.log combined
 </VirtualHost>
 
 ```
+3. Copy the [index.html](bla bla) file into the `edu/` directory
+4. Restart apache2
+
+`sudo systemctl restart apache2`
 
