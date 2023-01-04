@@ -90,7 +90,7 @@ Sun Mar 14 12:56:43 2021 -> bytecode.cld database is up to date (version: 333, s
 
     Start ClamAV
 
-    $ sudo systemctl stop clamav-freshclam
+    $ sudo systemctl start clamav-freshclam
 
 **e. Start scanning**
 
