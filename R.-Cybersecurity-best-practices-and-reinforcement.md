@@ -14,7 +14,7 @@ But enough with the chit chat, let's get down to business!
 
 After my extensive research I've reached the conclusion that the bare minimum necessities with the least resource consumption are : a firewall, an antivirus and intrusion prevention software, this is besides strong passwords and user configurations with restricted access (which I had implemented from the beginning).
 
-## B. Antivirus
+## B. Antivirus ClamAV
 
 * What is an antivirus? 
 
@@ -119,7 +119,7 @@ Time: 91.890 sec (1 m 31 s)
 
 
 
-## C. Firewall 
+## C. Firewall - UFW
 
 * What is a firewall?
 
@@ -184,7 +184,7 @@ Apache (v6)                ALLOW       Anywhere (v6)
 
 
 
-## D. Intrusion prevention software - IPS
+## D. Intrusion prevention software - Fail2Ban
 
 * What is an intrusion prevention system?
 
