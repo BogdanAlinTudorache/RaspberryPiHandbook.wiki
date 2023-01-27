@@ -32,7 +32,7 @@ Swap space can take the form of either a dedicated swap partition or a swap file
 
 Results:
 
-![Swap_on_free_h](http://drive.google.com/uc?export=view&id=1__sb4fAbfHN4bhr1MDJigamWZrXRS7Zi) 
+![image](https://user-images.githubusercontent.com/49557352/215068489-42597553-b86e-4022-b340-a082d8f9e2d0.png)
 
 
 
