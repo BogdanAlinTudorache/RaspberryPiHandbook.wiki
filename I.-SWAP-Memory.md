@@ -1,6 +1,14 @@
 Swap is a space on a disk that is used when the amount of physical RAM memory is full. When a Linux system runs out of RAM, inactive pages are moved from the RAM to the swap space.
 
 Swap space can take the form of either a dedicated swap partition or a swap file. In most cases, when running Linux on a virtual machine, a swap partition is not present, so the only option is to create a swap file.
+Better version: As software allocates more virtual memory the kernel commits to providing more physical memory; but often the physical memory isn't actually used/allocated (e.g. due to data from memory mapped files that remains unaccessed, copy on write data that isn't modified, etc). This can lead to a situation where the kernel refuses to allocate more virtual memory when there's plenty of free physical memory. There are 2 solutions to this:
+
+a) "overcommit". This is where the kernel lies (guarantees it can provide more virtual memory than it can) and becomes a dodgy piece of shit ("OOM killer" randomly trashing everything that matters because the kernel actually needed to provide memory that it lied about being able to provide).
+
+b) swap space to extend physical memory. Ideally this is balanced such that all of physical memory is used and almost no swap space is used (swap space is merely set aside to cover memory the kernel promised it can provide but isn't actually being used); but it can also be used to allow more "actually used" virtual memory with some performance cost (where that performance cost depends on how much swap space is actually used in a non-linear way, because "very rarely used data" on swap space costs more time rarely and "more frequently used data on swap space" costs more time more often).
+
+Note that there is also some interaction between "physical memory plus swap" used by processes and "physical memory (but not swap)" used for (virtual) file system caches. This can lead to an unintuitive case where increasing the use of swap space reduces the amount of disk IO and improves performance; because "less frequently used data" (used by processes) is sent to swap space to allow more physical memory to be used for caching "more frequently used" file data.
+
 
 # A.Add a Swap file
 
